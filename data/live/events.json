@@ -1,6 +1,647 @@
 {
-  "fetched_at": "2026-11-29T17:02:07.218Z",
+  "fetched_at": "2026-11-29T23:15:08.426Z",
   "source": "GDELT + Google News RSS",
-  "count": 0,
-  "events": []
+  "count": 80,
+  "events": [
+    {
+      "id": "gdelt-aHR0cHM6Ly9zcHV0",
+      "layer": "reported",
+      "title": "Удари на енергетску инфраструктуру потресају тржиште нафте",
+      "url": "https://sputnikportal.rs/20261129/udari-na-energetsku-infrastrukturu-potresaju-trziste-nafte-1206150221.html",
+      "domain": "sputnikportal.rs",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Planul lui Trump pentru Gaza avansează : Israelul aprobă o misiune - pilot internațională",
+      "url": "https://www.mediafax.ro/externe/planul-lui-trump-pentru-gaza-avanseaza-israelul-aproba-o-misiune-pilot-internationala-23851840",
+      "domain": "mediafax.ro",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5z",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "http://www.stardem.com/ap/nation/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_51072276-39c3-53ea-ab9f-e6c68fbfaab4.html",
+      "domain": "stardem.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5z",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "http://www.sitkasentinel.com/stories/major-opecplus-members-end-meeting-without-disclosing-2027-production-targets,189676",
+      "domain": "sitkasentinel.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "拓展中亞旅遊市場 強化樞紐作用 - 評論",
+      "url": "https://www.wenweipo.com/a/202611/30/AP6b0c8c0be4b028ec01961e74.html",
+      "domain": "wenweipo.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Usbeke Sindarow geht bei Schach - WM in Führung",
+      "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-usbeke-sindarow-geht-bei-schachwm-in-fuehrung-_arid,1029204.html",
+      "domain": "berchtesgadener-anzeiger.de",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "随着中国男篮惜败黎巴嫩 ， 沙特绝杀韩国 ， 世预赛积分榜 ： 日本出线",
+      "url": "https://www.163.com/dy/article/LCV6V6II05497GLB.html",
+      "domain": "163.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "أوبك+ تحذر : استهداف الطاقة يربك الأسواق والشحن يتجاوز ثلث قيمة النفط",
+      "url": "https://www.alwatan.com.sa/article/1190169",
+      "domain": "alwatan.com.sa",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5q",
+      "layer": "reported",
+      "title": "Musk SpaceX denies report that Iranian military used Starlink internet",
+      "url": "http://www.jpost.com/international/article-916522",
+      "domain": "jpost.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Šokantne poruke iz Berlina :  BiH neće postojati zauvijek , razmišljajte o alternativama . EU je na izdisaju  ",
+      "url": "https://www.vecernji.ba/vijesti/sokantne-poruke-iz-berlina-bih-nece-postojati-zauvijek-razmisljajte-o-alternativama-eu-je-na-izdisaju-2018032",
+      "domain": "vecernji.ba",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Uzbekistán y Panamá destacan la importancia de la metrología y optimización de recursos para una industria más sostenible",
+      "url": "https://www.ecoportal.net/mundo/metrologia-optimizacion-recursos/",
+      "domain": "ecoportal.net",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "W Petersburgu brakuje paliwa . Po ukraińskich atakach Rosja musi kupować je za granicą",
+      "url": "https://www.wnp.pl/bezpieczenstwo/w-petersburgu-brakuje-paliwa-po-ukrainskich-atakach-rosja-musi-kupowac-je-za-granica,1124795.html",
+      "domain": "wnp.pl",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9lbi5h",
+      "layer": "reported",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "url": "https://en.apa.az/europe/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge-539214",
+      "domain": "en.apa.az",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Usbeke Sindarow geht bei Schach - WM in Führung",
+      "url": "https://www.traunsteiner-tagblatt.de/startseite_artikel,-usbeke-sindarow-geht-bei-schachwm-in-fuehrung-_arid,1029204.html",
+      "domain": "traunsteiner-tagblatt.de",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Udari na energetsku infrastrukturu potresaju tržište nafte",
+      "url": "https://www.novosti.rs/ekonomija/vesti/1675926/opek-napad-energetsku-infrastrukturu-trziste-nafte-cena-nafte-goriva",
+      "domain": "novosti.rs",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5y",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "http://www.rockymounttelegram.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_db366d63-0934-5361-8b86-3144c99ad7c0.html",
+      "domain": "rockymounttelegram.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9maW5h",
+      "layer": "reported",
+      "title": "意向成交金额超1750亿元 高交会多领域采购需求集中释放 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202611303942548792.html",
+      "domain": "finance.eastmoney.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9jZW50",
+      "layer": "reported",
+      "title": "В Казахстане ввели в эксплуатацию систему водных ресурсов",
+      "url": "https://centralasia.media/art:62773/",
+      "domain": "centralasia.media",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Крах : ЕУ ће се распасти , Балкан постаје срце нове Европе",
+      "url": "https://www.politika.rs/scc/clanak/807405/krah-eu-ce-se-raspasti-balkan-postaje-srce-nove-evrope",
+      "domain": "politika.rs",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "This Small Business Sells Handmade Ornaments That Are Keepsakes",
+      "url": "https://www.wlwt.com/article/craftspring-christmas-ornaments-anne-laure-py-interview/74554915",
+      "domain": "wlwt.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "https://www.mesabitribune.com/ap/business/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_a06c44bc-1bda-5901-a6b4-4dbc9cb86063.html",
+      "domain": "mesabitribune.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "From Baltimore To Tajikistan : How A Young Innovator Is Taking On The Global Water Crisis",
+      "url": "https://www.scoop.co.nz/stories/WO2611/S00277/from-baltimore-to-tajikistan-how-a-young-innovator-is-taking-on-the-global-water-crisis.htm",
+      "domain": "scoop.co.nz",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9qdXJu",
+      "layer": "reported",
+      "title": "De la gastronomia chinezească la muzica arabă . Tradițiile care ar putea intra în parimoniul UNESCO",
+      "url": "https://jurnalul.ro/cultura/de-la-gastronomia-chinezeasca-la-muzica-araba-traditii-parimoniul-unesco-1050820.html",
+      "domain": "jurnalul.ro",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Бензин и дизель подорожали в России на 15 % с начала года",
+      "url": "https://www.ng.ru/economics/2026-11-29/2_9634_crisis.html",
+      "domain": "ng.ru",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "La OPEP+ mantiene su oferta el primer trimestre de 2027 | Todas las noticias de Palencia",
+      "url": "https://www.diariopalentino.es/noticia/zb80ce6e0-37b6-4278-a0474440912e5281/202611/la-opep-mantiene-su-oferta-el-primer-trimestre-de-2027",
+      "domain": "diariopalentino.es",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Новак : « семерка » ОПЕК+ выполнила все обязательства по добровольному сокращению добычи нефти",
+      "url": "https://www.bfm.ru/news/625363",
+      "domain": "bfm.ru",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Da bolha de IA à China : os 10 maiores riscos para seus investimentos em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/",
+      "domain": "infomoney.com.br",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Israel aprueba la entrada de la Fuerza de Estabilización en Gaza para  desarmar a Hamas  ",
+      "url": "https://www.elmundo.es/internacional/2026/11/29/6b0c8ff021efa0506d8b4588.html",
+      "domain": "elmundo.es",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9objI0",
+      "layer": "reported",
+      "title": "Zoskupenie OPEC+ odložilo rozhodnutie o ťažobnej kapacite členov na budúci rok",
+      "url": "https://hn24.hnonline.sk/hn24/96315954-zoskupenie-opec-odlozilo-rozhodnutie-o-tazobnej-kapacite-clenov-na-buduci-rok",
+      "domain": "hn24.hnonline.sk",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "El Salvador se encuentra entre los diez países con mayor puntuación en Ley y Orden , según encuesta",
+      "url": "https://www.infobae.com/america/america-latina/2026/11/29/el-salvador-se-encuentra-entre-los-diez-paises-con-mayor-puntuacion-en-ley-y-orden-segun-encuesta/",
+      "domain": "infobae.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets",
+      "domain": "winnipegfreepress.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Zoskupenie OPEC+ odložilo rozhodnutie o ťažobnej kapacite členov",
+      "url": "https://www.teraz.sk/ekonomika/zoskupenie-opec-odlozilo-rozhodnutie-o/1011478-clanok.html",
+      "domain": "teraz.sk",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hemgu",
+      "layer": "reported",
+      "title": "В Атырауской области завершились выборы в маслихаты",
+      "url": "https://azh.kz/ru/news/view/135156",
+      "domain": "azh.kz",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5i",
+      "layer": "reported",
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "http://www.bozemandailychronicle.com/wire/business/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article_2663660f-1331-5e9c-99fb-65adf4d8c0f4.html",
+      "domain": "bozemandailychronicle.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Musk SpaceX denies report that Iranian military used Starlink internet",
+      "url": "https://www.jpost.com/international/article-916522",
+      "domain": "jpost.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hcmlz",
+      "layer": "reported",
+      "title": "OPEP+ extiende recorte de producción petrolera hasta junio de 2027 y aplaza nuevas cuotas",
+      "url": "https://aristeguinoticias.com/2911/dinero-y-economia/opep-extiende-recorte-de-produccion-petrolera-hasta-junio-de-2027-y-aplaza-nuevas-cuotas/",
+      "domain": "aristeguinoticias.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Zastupnik AfD - a : EU će se raspasti , BiH nestati , a Balkan biti središte nove Europe",
+      "url": "https://www.index.hr/vijesti/clanak/zastupnik-afda-kraj-eu-je-blizu-balkan-ce-biti-srce-nove-europe/2862477.aspx?index_ref=homepage_comment_box_d&commentId=12604271",
+      "domain": "index.hr",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9ob21l",
+      "layer": "reported",
+      "title": "Russia wants to build a new security framework to end the war . This is why it wont work - 30 - Nov - 2026",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=458965",
+      "domain": "home.nzcity.co.nz",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Zastupnik AfD - a : EU će se raspasti , BiH nestati , a Balkan biti središte nove Europe",
+      "url": "https://www.index.hr/vijesti/clanak/zastupnik-afda-kraj-eu-je-blizu-balkan-ce-biti-srce-nove-europe/2862477.aspx?index_ref=homepage_comment_box_d&commentId=12604285",
+      "domain": "index.hr",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "湖北成立联合调查组|湖北省|荆州市|雨水|丹水河|青吉工业园区 _ 新浪新闻",
+      "url": "https://news.sina.com.cn/c/2026-11-30/doc-inkamesa4068898.shtml",
+      "domain": "news.sina.com.cn",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Who Gets to Define Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wYWV6WW1WVy1oYjlOVTN1UE9nR1lScXNpMXRqS0poZy11cWFNX1RSNEJzbE9VLTNOeE9NVkJLeFc5UUdOR3FBSGVmeDVaamloMGxzUWhjdUxKLWtjdGVqc0pBZURPSVBtUzhPZUlzMmpBUQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "China's Global Clean Tech Investments: Opportunities, Tradeoffs, and Lessons for Host Countries",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYUN2UVU2MnpvT1V2MjNBdHF2WXI0dk8zUEZCQ0xfdlFydE1QVnA1YXdQd0ZNelBOQ3ZZWE5WdmtTNnVfZGVxTk9ud1pZdmhuNHo5NXhWSGtnQVA2ZUN1a1hGbWVURjNieW1zczB0aGlZaHBYcGgzWlRvNURnWlBVbG1aamZST1JUTnVJbldyQ1ZKbm42YzIxcGlzbmlSY2JtOUZJVHNDOElQSU9jMWo2MFB6YUNhd2NacVREczk5NTJjUkRXbm5YZDlaRHF3cDlk?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Hong Kong makes Central Asia tourism push with direct flights and travel deals",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcGdZNl9FNFRfY1lFZFVLUXZLWkpqeDRIazk3VzNzTVBTSk5VSjR3VDZDeGxiUkNmeHR1SjNKY1QzZ3dXbnBoSy1ENmxKTlFxUzZOa2ZJaWJUenZsVHlGa28tMXpNNkVheUV4MlVQZWZ1Z01ISERGTzdSaUVsMGV2V1B4SDNmdnpLTktwRnVoZmhVRWpRMGpYcHIzUXUyelZpMWszTWs2QkdwTzM1SzJsUG1TT1BtZGRyUEhjQ0hvbG9WTnJhZVRGdGxHdTVfZ9IBzgFBVV95cUxPMmdDeFh5RW56aG5sbmhkTVhxRlBHdjE2YW9VNU5teEFVVzJzQnQxSktySV9lRERsb3o2eHIxbjdXejhxM3Z1RUlpSFJ5X0hNVkxRZmJkOE5MSVpLWGxpX2tTRURNaEVHNWdrb3Z3THBnZk1KZzNIQmtYTVJfMFE5S0VPZ3RwSWRYdU80TjkyQUtvUVF4Q0ZzY0RseGRsa2FrcnNvSGlxTkhxRWpjYmVQU1FCajkwV1pwRmZTZkk1Z1dMZXZSTWhHT1lHYUREQQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "World Taekwondo Grand Prix Final Concludes in Astana with Seven Nations Claiming Gold",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmlMS1BOaG0tUUpsLTMwY3VQalVyRFlWdl8xNExBMXp4NmNNR2lBT0JPcjdTMHZzcUlNcEpWVTRvbWZVVmhSeVU3V2JYRGYxMENwbVhZSmxpVUdKbFZVWTI3c00zZ2dFMkpSSkQ5Q01JZDF1dlVlZWptUF9YU2pVRkctbVVsRzlkdWpjdV9hNzZDclI4a3FYTWZJenVCdEp1Q3poZV8yZjktdw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "At the crossroads of opportunity: McKinsey’s next chapter in Uzbekistan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3F4NjRQUGFHWDFINUZTUTdRcldWSFduckpKSURONjBzVmdYZFpieWJDTDhNUEpHdGFzMjFZT2JlSXNxbHFuajZheTRIaF85Vi11aldoX2c4WjJwT3FwZDdEdXo2eEViU0Y3RlM0eXltN1lMenllcGFXNUhnSEd2WG5mS3YwZGJVdFEzMnR0Q0RxbkJjdkdKY2EzTUhqOHNUUndaVVpTT3JvbVM5eU41Wk5pNjVmXzg1cF92dHEzQmxBUQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "El Niño is building. Europe and Central Asia must prepare beyond the forecast",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVxUzdLNmJCT3dVNGl6UzdiaExxWmdSSDNrS0IzR2EzVHQ2XzBnZEFfVjdCZThNMTVud0c1ZFpVVTNqVlpZYlF2UmJTellXTzR5TWhxNnlWY29RTVBIcV9ETURUVkxfaFFraG5fblJoTjNTeWl2LWltY2tNT1NDQ0c4bW5TSnhnWjVyblk1am95NjlxQ1BOOGZzZm1vdFNKSW9PV1BzY1M?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Central Asia Critical Minerals Race Against China 2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTJTS0NoUzlXbDhFaHVEWkZqWWVfdlFOZnE4MTNqdGxjZHFXT0VhVnFCWkpJMFFXYllpS0ZKZ2EyY3hlNmlXNWJFT2E0Q0RJU0VhTG9GSVlNampkWnpXUUNsa1NqOGxFVVAwcWJ3MzhweXRVSUd4WFlESmw2NjdXU28zTHd3dy1uUUhpOEZR?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Building Strategic Autonomy: Kazakhstan’s Multi-Vector Approach to Aktau Port",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2Q3ZXBtSHBoYUh4TGotSWh5WFhLQTBHSTJXOHZna3lDUWxkZkowM0piQjl0NC0xcTJ1MGM5WlB2aVFTVFVVQ3Z5RGlydTlYMWFIWEFUWVktYU5qbmdwcXhLMHB5MlloOV9WOWRjYlUzSDRhSFg2TE5oYU9HOHVNQVF0MDVjUldHaTlmWXJ1dENWODVZWkxJOE1NakxVaHFpUzVvNld3?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Turkmenistan, US Discuss Trade, Energy, and Trans-Caspian Routes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2xWTDU2d3hrZmltSG4ySHNlY2pCWFZxbldGdkFxbHItaWM2RUIySzNRYWx3LVVIT0lPRTJFcGE1OXVYU2tnbHNFaktoVkVIME9YVmp6NzJZTUd0cy11S25adnVhRm5jYVVtdkZ6czBRMndWYmpHZW92SWR2NTROSUNCN01adUxXVTNLdHRYd0tqYjNiNEtmeTk0QTh4VDFsRFdIQVMyVXhfMWlPZlNsag?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Students from across Central Asia Discuss Ways to Strengthen the Implementation of the UN Convention against Corruption in Tashkent",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWkJxVGl3eUdjM2N3bzRoNDlYTVZDVWRuVDVnMEtCOWNpanpPNndTRW15bHFHMl8tRFNoZFVPUk9UUXhlOHh5OGozdjdscGZrYmZBUFJNalcyQ2FGYTlzNkJ2ZGdKYmc2bEhvbVYtVEY1Ml9mTjkyd1dlMzh6aHBLelRNdG4wZkJINGlQTEowNVBhdFNYLW9rRHYta1hSR2k1cGVOTkFyaC1KM0MyRXcyN045aW9JbWpxTnlmYzYzdFIyem1Lcm0xYWZBN1ZoY25KQnAzcWducTF4RmhURTNEVTR6c3M1RDlf?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Will Central Asia Become a Bargaining Chip in Ukraine Peace Talks?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNek5DX1RCeWZsa0FpbFlkaE4wT1hKRlhGYklrMmpxSG9vYWxZMUE0S3hkaUZPNXlQU1p5cE9HUXNKLVpMVnFuZFhpZEtyZ21kTndKMkJCLVdiMHRjNzhrZjdFbGpmamI1bzBnSXNPa3NvQ1p4eUVmRk1vcm1lUjRGX0JIVDZ3TUY1V1hkX21OMmtqeEh1QXFhemxjTFUxQQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Central Asia's fresh fruit trade diverges as production expands and export routes shift",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUxFMUVDRVVjZ2VlTEdhSHNOaWlIX2VURGNlTzhQSG5kNmI4M2UyWUlrNGNKRnlSb1VZWkdLRmM2RGE5RmVTOV85c3hPNXI4SHlwYk9WcC02RzJqOEtzSC1lUG1OWkhVOHB6aEFYYXJuRU1fYnhySUZvdmFXOWhTNDZ0Y19kOEdUQlFBdHNHUktHaWtxbjB3dlhRckg4U2YzdjJJYTdoVldMVUxyaDFQY1J3WngybGEwVXFBUl83VlR6WnlzTHZTR1NUWEVUbGwyMmpmM2tPNU9USVRUTXc?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Samson Sky's flying car takes the stage at Central Asia aviation summit",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWNUcEp2dkg0NEFxSkFQZldrX2RFaS1UdHo1ZWU4QnFHTlFBY3BHX3l6TjFvSnlxSFZiU3ZOWTNfZWlfVVJWOTUzQ1lJWElmRXNqbUVRYjNrZ1JyaW81ZlZBU0Q5dWtpUGZzcUYxdzh0TG4wczhpaWZCZERqNUVCbmNVRnhHOVJkQjBJdmlUdzJ0d0NteHJjX1ZqV2l0d0YxXzJEcnl0R0k?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Samson Sky Presents Switchblade Flying Car at Central Asia Aviation Summit in Tashkent - Avi-Go",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyZ3VEVm53NFcxU3MyLVlDWlJFa2tEYThyRzdjMzRGYTNqUUFOS3VJZ0xTMGRtcG5NSGNvLWY1TnNMZ1J1MU1xRVBodkxpOWRGbGtjY1dDUmVaaFJBMXJQVTZYYVowNGUzdTZsZUFGYWVoWkU?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Who stands to benefit from Central Asia’s common electricity market?",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LelVJZWI3LW9GOEt0VjhoMTVTb0h3LUc1V0Z3TFlKYWdVZGc0Vkc2YXRqZlpRVk14RDNuOXlTTmxIWDZaZDVfLWhhLUlTMXNGQUZxR2w5eURSaTlVR3R2bEpKcFZIRTBaN21MS0RHaFoyWW5OejU1Sy1tUmlLZw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Russian engineers dream of diverting Siberian river flows to Central Asia – but it’s a big ‘Thanks, but no thanks’ from Uzbekistan",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXFJemUweDB0MTZzTnM3eF9xZ3lFelc2Ui1lUDlQX0JJOFRuZ2ZpemFQLVlWSGlXVnpNLXNzaVZ4X2FIOVBQVmNCeFUyZEJya0JMNUVQYzdmcks0emdlRk9PQWItLXRxTWJ0QjEwNE0zOVFObDR5WFY0NTJ0S0lIZ0cyT3hvRFVSS3o5cHcydC1zV25EcGRLOVpjdk5mcXRR?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Iran, Hungary and Great Britain Claim Final Titles at Astana Taekwondo Grand Prix",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmE0ZmloUjh5WEtTbjNiTHJoNVNpQmd0ckVKRm9jajdNQnljbGhCWWRVRFhVSWJSNjBfckNNNGxJYWtFSnZlNVV6cFVDUE5UcmwwdGRXVXBiVVJHa3pZYWdaMjhkc3dPWWxIMUsydi1fTTFmeGZOTWdYZXhWcWxOdnoyMTRwbE8yWG4xS3lDQ3RkdlQ3Mi1tRzExNmpvbXlrMG5r?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan to Become Central Asia’s First Country to Host Four Satellite Operators",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEp0ZTFOT3NiUGIyMFM2b09mT2x5V3F3dHJ0YlpzMkxyb0dMVkZZZENkNktmYTl6X3FYdmg1N2NZMUNKRkFkM3JjVV9uUnA3a1NXT04yaEdkR3hNQU5ib1Zhc18tSmhEbHFKMXZ5SnFVc2FsN1dtX3VxYWxyN3RHUXFvTWNjQjc0RkNVMlVlY0I1WWxxMENTbk5HTV9IcUVsaXJmWXpOeWs2RGVKb3ZmQkFhYWY?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Tajikistan Winter Power Shortages Threaten Forests",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KYWg4aC1lbjd6WVBPN0R3M2dTT0tPLURsdmcwcGM5QWdHeEdWSWhNT1Q4TS1wLVpsQ0pKNk9EOFJmcm5hS2VtUjdHRW5TajB5QmVEb2s0ZU9RSXA1VGgtdlBBaTdDM09rSVNNcnJTNDNsdTBjbUROcF9Odw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "World Taekwondo Grand Prix Final 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNU1HRndZTjRkQkRwdTRRSDkyWHNOLUdqVFhIQnZMNW1YemxZY2M1bmpueC1QWE83X3BTRkI2MVloOWJVX0JVMC1HbWdPZFF2cFEzUl9NSHZNNzR1cFBWTWJsZlROSnVaS3c?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate; Kazakhstan’s pharmaceutical ambitions could shape Israel’s next chapter in the Abraham Accords",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOdkpveGlWQUxXSHpUTVF2Q0Z1WU9SbXlaZWdsSzY4UF9laXhhZEpJNU5qQ1lfZGlERldhMmJfQnhZbmxjWm5nbHp2NzkxcGZOYUhmbzNOeDlaV25QbmpBNWFPVjFRRkt0cl9mOUx6T042SkZEaFo1cFQ2VG1leXhJLUJOM1JaaEYyVzJENHNQY2lPYTItU2tQaVN1Y3JiQXRBb2lQc05aWGpZMVJsX18xcHJHQWZLQ2RNdy1SWjl2dExlemlRNkNLSTJGcFFUZVVsSnNxOEZCRFpXMGpxdlBUYnVvQW4zaTdhVHhMZWlFRVZpZ1NmNFBoV0RzY0VSUkczRXM3ZVVhc2R6VWlyNk1vRThmQ0tOWUF4S2ltUDdBNTBfOE5yaldsQk5HdFFVZG94LXdnWk5B0gG2AkFVX3lxTE1uRVJDYWlOaVpUaXAtQ3VCTl9tWDlEY3VhanJlZ2RWZmdrM0VFTnUzZUdhVXhsbk1ZYm9uZFhhdXh1eklZT0ZDWjZwTGQtQjRQTVZRR1ZnT3JUUFFWenU3ZG1FVW1zVUJ4Q2NjVDNHcUM0ZGJEUkxsSVd5SjhDRTdVZlg5aUZEVFBvZW5GRDluZVAtSmQ0N05yZnhteHhZdDRkSEtRaFJLVThlQmw4RkI3WnlJRHNuMUJTeGpYaTFvWDdjMXlrNEhmVXM1anN2a3hwZExLZDZ3QURaUFdVdUZlRHhuNHA2TDBnMjR3NVRkUDBVaHZ4MlhiV2lfVE9ZRW5jODhkcWdnSnpzX3RtOF9KU2dPNDdPUXlXN2tRWXYtWnNaYXMwd1A0bUtYY1ZBWU01cThIWXc?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kyrgyzstan Electricity Imports From China Could Begin in 2027",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlV3BzTGFIUzV2YjZPVGJBd2VWVmhaVmU1djAwNUJ5Y09VdzFZNHRQTkM1ZWhCb203NDNRczA4NXdDUFk3YmdmU1VOanI4Z25EUVVBb09mZ2pmRlpQMTlJR0ZRVVp0UUpBaUYzNk9iQQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Binance aims for 3 billion users, plans super-app with traditional finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT3Z6NzdSaGlpbUd5YUpuaFVRaVNMcE9uY1BCcldnX3VmMkVPd0lEVTY5RUQ1Wml3NUVCRktvZncyWkp3bGo1ay1Bcm1OZ1RVOUswUGRmbzVpWDQyY0piR0kzY19CLUFHa3EyLW01UDhza2VnUUlqcG0wLXkxQ0pZNGx0V1VpNkxjZHloSGZtNVk0SVBRNklmUUFKZHYwZw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Uzbekistan and Kazakhstan reopen key border crossing for up to 100,000 travellers a day",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnNVdUMwcjNFb2tqTkdBSk44WXJMUS1rRmxTemV0a3c5TXhTdk5ST1liS2RQQ1psMUpOcVN3LTVGTWl6N21OWWpYdXg1QkRSUjhROGxhY1QxRzAyanlaakJoRGpJVFZqTlE0amtYNTBoTUxnelY5eHFmcGNYYTVVX3lwQ2FfR3ROVVBjbldFcnhXMXM?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTVVcy02U1V1TDBJdUowZElSVFhjaGNJd1ZzNEVyUktZeDlYRThmbWFxdUlKY2cwc192WUlRY243LTZrMU81cXNKNXlGMlZwdVo4dURyclRFTXhDTnRUYUszQWhEcDA4bGo2RUpELVQ1a1R6VE9PZmdMdVRmTXVOdG1wYTJIVFpaQ0wwWTduOXpWQjQ1OVlrcE1NS2I3VVdFdnRKa29kYl9sbzNEcnNaS2huQzRNQ0xrVS0xMUJKT1h0Rlp1ZWfSAcYBQVVfeXFMTzVpNzRvVWRIYWlRVkQtby1kZGV5UkR0Z1RRNXYxOHdvbHdkVElwOWx5NHhMWTlGSk81Y19SQUtQeDkwRE10SnRHcVJQVVJ3UWZwM2tQODAwY1pMQmJUUU84cld2ZF9vR3d5Tlh2Vm8tN1hVc05Qb2ZtTXBnRkFmUGRKM0tUd2J4a3A2ZWVvMDl2WHphSUtQSG8ydmllYTZ2cVNBOUZZT3hZVXBtYnFwY3hfcWhuRDdWWHJJZ1lBbElRb2xtM1Z3?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "'Plan B' spreads as countries hedge against great-power deals",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUtkN2JoeEp3alRzcFJTMGpJaVdpZVZwWEJKTnFQdUFYUHlkNmkyLS1vMy1xTzc3UDNfLTB2RGJycWJNaDMweVlMU25SdXpQcXpGUjZ1NDVjQlZNNGY1WEtCNnBweEVlSUZjaWhtREhZZWVkZnZBSnlhMnpFUmhUSkFGcHprSDZVaHpsR1dnVkZiODV0ZVpTLS03aTZneVdwVmZF?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "China Positions Community With Shared Future at Heart of Global Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2djSXdZNEZxcldyTFpZcHpEeUs4bGwwTTdfUG4yMWUtNzBhYkxQZFJFYmROWkNKU2RBQUp4dWh3MjBRTlgySHdVaVdKRVFjNG1FYjlwelVFeVJCbUM4cURkTW04UFZuWTBuQVdJT2RIMkJBU0FBdXNGQTA1QkR5NW4wZ0pjT3pmMnUwRU83LTRISzRCNXdEc3V0eFQ2Yi1MbWFJOGF2dzB5dw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "From 16th Seed to Silver: Kazakhstan’s Batyrkhan Toleugali Shines in Astana",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEI4czY5ZVN4dWxqNnBaSS0zZVUxR01CT1F5d3ZuN0VHMjRSNzBLX1pndzNseWpISWVqdWo5X3RwZUlsRE8wR0lXbzhtWlZXNlN0cnM2NXh1ZklVLVJ4aTNrOUw0czFxa0hieFdDOVgwSGo4MFp4QU1OZkFTMnNjMjlEcEpsYmZKcWZpWHFBaFNHSUZ3amxleTl3?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVF5NVp3b0lpWFk1aXBodldtTDcyZ0Nodm9FcW1DSXBYZnBzYUpubHh5OTJ0cWthZ3I0X2ZXQUF2eFpUbVduTFpvaVRUWGU3XzN5d1BnQ0dxT05hNWZnWlR3ZG1Mb056YXI4MjhJSVRYRlA4a1oxNlNOaGpaMldPaFlYSWJhSjBUTU1OT0E0UmlKa0lkbzVkekMxcmRIV0hUeUYwSUNZbG5WaVJmT0tfdWJwc09QaHZuUEJGb2tnLUxITVpyYl9GNHpycDJlU03SAc8BQVVfeXFMUGl2NnViRU5ndEpCM1NZaDQxY3Z5ZUo0eEd4OEhOaVdPaEhHVVZQTHk5TVBSVE84eFhQNDZFdTUyVlRhQW1NdGJNVXE4N3ZFbW1Nd2xkYzZ0UmJJemYxWGR4cHZ4RF9tVjJvd3dvNmNqaE5FaXZTRGoxazRZZEp4enNfaGFManM2SU9WU3FlQ1JFMkRYODlPRlhkX21PamFpTnFTdVBjRHBJT18xejhvRmFrSGNiRHFZY250d0x0cFYwT1NRR0JTb09qaW5Za2ww?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Uzbekistan Claims Two Golds at Astana Para Taekwondo Grand Prix",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTYzYWpROWFwbkJpMjBscDBkSU9YUEdocFFVNFY3Z2JsTkdvVXNtdVQzT2JzNjhLMjRJMzVtT19TMTFaVWpCYmxPS0d4dnl6bXpDaVRfVll4ekJxeXlpbGpqYlZWWU9LYU5BcTBNbGRwbkZwdFZLcV9mNEx2ZDVROXJaODJjRFE3RnRzMg?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Over 4,000 Central Asian Soldiers Believed Killed Fighting for Russia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNVRNV1o3NnFVWlotVF91UG1tSUhLM2hHZU9rckNLZFM2M1JoM0ZRSkkwSFE2OTNNYVkyQ3oyN2NWbEtCVlRlOV9XS1UxSzNNSTRPaExwSmV0MDhiZ3otRUNzVEZDdXFlYjQ3M2xSQUg5Z3hB?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "HKTB Takes Hong Kong to Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dfeER0bFVLSlY3ZXN3OWx1UFV5QjVfOFNiRWpDMUVkU1doWDBqSXp6bFB3S0ljTF9tbDQyeVE5RzdacXFlcGR1a1lKUW9VOU9yalBKdTk4SzJnZGRNbHU3WnVMbHNmMkVWa3JaNmZYYmVMMGZiXzA5d1h6bmxVaWhBZ1g0aURZaUZJUE94NmxHMnZFdkdZ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Two markets, one pitch: HKTB brings multi-destination trips to Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMENsZlVSa0ppNDkzb0Y0N2s3YVFMVXd6eTFUcXRscVY2LUhILVhHNTlaUTJKT0s4WDhhRzhlOXZXd2ZqTlNyTHZMM1JTSjE2Wm16ZE9MVVN0NVBZZm15Zk9MMGttUnZiQUw4aTIweXhBU1pYa0VhMGtTYnJTbWhydjRhWWxKbXhWM1dzTHczdGItWnRieExRVFA2Ym5zcTB6cWwzVHJ1R3dQellXX2VCcURhZjdVVTVSM1JuVWFlM1FVZw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Uzbekistan and Kazakhstan reopen key border crossing for up to 100,000 travellers a day",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUENxeUZxQzhJU240TzAtdDRpeEFUdmlQck1IWjI2bUZvLWhwLXpfY0JucllVbEdVRUJqN0xDVm4wTUtIbXBUSU5VMlM2WktlNkhPOGhCNzNZc1d4TTU4SmV0dGhMZEJMMzRpbi1FQldSemZOMzRnODdZMjh5VVZPbmI3MWtBT05RS25VcDUzYnI5YjE0S2RuaU5yLXgweGhJOHdxWTYwVWJCYzlZeFg5YjRac3MwVG1zYzN2eXFROA?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Improving Connectivity for Critical Raw Materials in Central Asia: Insights from Industry",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDJjMS1hX3dfSGtRRWtWek9vLVZ6NVVxamhvTzNwMC1OTnRsUExHRUdianh6TEN1d3pHWEdPN0pqSkZEblNELVBMekY0eFB0MXZsUDcyMlRwSnVkRmlhSzNOSGNQVTVRRUpicUo5YVR6NExINUJ4T3cxNm92ZWpOMjh0U1hZVWFDVnVWdk9vanJ1X3E5Z2RFeWFJRkNWdHdjZ3ZacFdDd19kT1J4YjFXM3dDNWtxN2dMSDQ1emx0OExWVGgybDBEZC1MUFhiVHJP?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakh banks raise $1.5 billion to fund private takeover of gold miner Altynalmas",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnEycGdycVJGZklUSmlQTTRfUEtkWE10d21kTnlkbnB2blJXclZuWU5scTAzQkIwaTloMld2Mzh6QjlCajVxMXdBRGh6TlNTSDJBS1VDSnkyN0dIZDVyd1o1NEZpemVxRUtKZ3Z2azNicmw4dXMtY2U5SFRHWFNkR3NobVM2QkxueU1CNGt6d2VJdEhGQnRKS3pGc0lmOVVZSk55V1c0RWo1M0ltOXhFVTMyTQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Central Asia Wants U.S. Investments. It Is Less Sure About U.S. Conditions.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWU5TnQ1ZURqcC1EOFoxaU1CNnYwcTg5c0YwakYxUW1vcXM0N3pIb2s4SjhobGFxTThXYkFxTmN2cG9oYlFYTFZoaVI0ZXpRUnVCMzJ2cTk1c2l3LXFDUDRaOUVVdFJYRzczRFlCZER3NHp4X0RkV2xRbzl2MktWV0dhM3JLeHFNbEx0c2h5YlBYTVRMcEN3aW1uQV9xM0U?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan Handles 84% of China-Central Asia Freight as Regional Trade Nearly Triples",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajMxMElwYW43dTFKX0cyOTFwOHgtcXBoSXhfRk1hODBibUpaMTZ3VmYzQ2dwYzZjN0RNZnhHZUxqQUpSLVNBQ0R1a2NRMnNIeHp5LUxwVUpDdlphMFpfQkxGLXhKVnVIYmlQWW1jUkU3NXU5Z2Q5MEtZa1p5TTZ0RkhlQUFYZmJseHlwZFo5WlMyTDhZenVtZEVITnBZOWxUaTZXaEp2N0k3cGs2YWZPSS1jMl9wRnJy?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "World Taekwondo Grand Prix Final: Five Champions Crowned in Astana",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFk4NVg4bEpQN3JYVWR0UHJiSG43anBFeFlpb3RVQVlwdWU3Ny00UzMxVDBWM2RLcGxtSTljQTRRQlB0WE54QlRCYVdCTlR2WXBOZWhMX1M2N3hSSHhfdGlsbFRRbGl3STVmNGl3T2x6RUFla18xRmVCd0RlMnZkQ1RkUHZZRjhSajFub3hhOA?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Ukraine says it used laser weapon to shoot down Russian drone for first time",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGlzOS1SLVB4Wkh1eXNiT2VoM1pEeGhGd2xxdFFueW9lYmVmT0d5ZUhxUzByQ2I5eWIzaWk1UGxpek5TMDQxcjNDRkJHU0VpcUdyNWJBLU9pYmhTOUdfQTlDZ25xMW9GMDNtQ1BOczJmazQ5c0JmTFVqazZNWGNyQVZYeHhPNm9IMUMwWWdYdlhWZ1lvcXc5ME1aOXFrWjBicG9lNVhXekxoVng0ZjZBQ3BOSF9YU2ZuQWlpTkptcmpZNkhpcVhlMzJxSDJkSW9FQkV30gHTAUFVX3lxTE93Zmt4OXVUTHFsSXpNZ1FGaWtYNEUxQ1F4ZVVXTEJTOTcyeGxubkpUWnJJaS1jMzRGUkx6Z08xc2tPWmRnSk1DaG1peVBuYk10MmM4cGJUdERJVmdzN0ljZTZCbjJHVG9IeFFDakwtUlRZbXZITEl4VVhha3dvUXpwdjFvUG5CamRYNGEwV0wzUkZ6Nlk2bjhVd01zTXhscDZaTWl3MXo0R2hMcXU5bnlsTXJWb3h4MmhqaWUwOW13OWJLbTJyeDh1Z3JRaG13cURkekk?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-11-29T23:15:08.426Z"
+    }
+  ]
 }
