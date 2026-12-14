@@ -1,23 +1,335 @@
 {
-  "fetched_at": "2026-12-13T13:59:50.009Z",
+  "fetched_at": "2026-12-14T04:53:20.935Z",
   "source": "GDELT + Google News RSS",
-  "count": 40,
+  "count": 80,
   "events": [
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Pakistan , Huawei discuss cooperation in AI , connectivity",
+      "url": "https://www.radio.gov.pk/13-12-2026/pakistan-huawei-to-strengthen-cooperation-in-ai-connectivity",
+      "domain": "radio.gov.pk",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hei50",
+      "layer": "reported",
+      "title": "Bir çox ABŞ şirkəti Azərbaycanda biznesə başlaya bilər -  Ascend Technology  ( VİDEO ) ",
+      "url": "https://az.trend.az/business/4257099.html",
+      "domain": "az.trend.az",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Showtime in Miami : Die Welt bei Trump zu Hause",
+      "url": "https://www.epochtimes.de/politik/ausland/showtime-in-miami-die-welt-bei-trump-zu-hause-a5689165.html",
+      "domain": "epochtimes.de",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Weapons smuggling exposes the flaws in Israel approach to Syria",
+      "url": "https://www.jpost.com/middle-east/article-918032",
+      "domain": "jpost.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly90aW1l",
+      "layer": "reported",
+      "title": "Central Asia at the G20 Summit 2026 - The Times Of Central Asia",
+      "url": "https://timesca.com/central-asia-at-the-g20-summit-2026/",
+      "domain": "timesca.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Finance Minister Meets Russian Delegation to Discuss Digital Track - and - Trace Systems – News Makers",
+      "url": "https://newsmakers.pk/finance-minister-meets-russian-delegation-to-discuss-digital-track-and-trace-systems/",
+      "domain": "newsmakers.pk",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": " ¿ Qué es el G20 , para qué sirve y cuáles son los temas clave de su agenda ? ",
+      "url": "https://www.martinoticias.com/a/cumbre-del-g20-qu%C3%A9-es-para-qu%C3%A9-sirve-y-de-qu%C3%A9-se-hablar%C3%A1/486333.html",
+      "domain": "martinoticias.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Скончался ветеран ВОВ Знаменский , сидевший на параде Победы рядом с Путиным и Си",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/13/1420407-skonchalsya-veteran-znamenskii",
+      "domain": "vedomosti.ru",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Spain U - 17 Vs Italy U - 17 : Italy reach first final after 3 - 0 win",
+      "url": "https://www.el-balad.com/17075551",
+      "domain": "el-balad.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "  Special attention is being given to ensure quality education for industrial worker children  ",
+      "url": "https://www.radio.gov.pk/13-12-2026/special-attention-is-being-given-to-ensure-quality-education-for-industrial-workers-children",
+      "domain": "radio.gov.pk",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "2026UCI格兰芬多世界系列赛海南站儋州 （ 洋浦 ） 个人计时赛开赛 - 南海网",
+      "url": "https://www.hinews.cn/page?n=2851255&m=1&s=1044",
+      "domain": "hinews.cn",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9odW5h",
+      "layer": "reported",
+      "title": "永新 、 沅辰高速公路项目通过竣工验收 ， 进入运营管养阶段",
+      "url": "https://hunan.voc.com.cn/news/202612/34498918.html",
+      "domain": "hunan.voc.com.cn",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9leHRy",
+      "layer": "reported",
+      "title": "Budapester Memorandum",
+      "url": "https://extremnews.com/meinungen-kommentare/d5941a3a4e3fcc6",
+      "domain": "extremnews.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "G20 Summit In Miami Offers Spotlight For South Caucasus , Central Asia - Analysis",
+      "url": "https://www.eurasiareview.com/13122026-g20-summit-in-miami-offers-spotlight-for-south-caucasus-central-asia-analysis/",
+      "domain": "eurasiareview.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Světoví politikové přijíždějí do Miami na summit G20 , jehož hostitelem je Trump - uprostřed problémů | 13 . 12 . 2026",
+      "url": "https://www.blisty.cz/art/138103-svetovi-politikove-prijizdeji-do-miami-na-summit-g20-jehoz-hostitelem-je-trump-uprostred-problemu.html",
+      "domain": "blisty.cz",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Trump sertai Armenia , Azerbaijan , Asia Tengah tandatangan deklarasi keamanan",
+      "url": "https://www.astroawani.com/berita-dunia/trump-sertai-armenia-azerbaijan-asia-tengah-tandatangan-deklarasi-keamanan",
+      "domain": "astroawani.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "G20峰會倒數 ！ 川普 、 習近平今年第4度會面 會談重點 、 關稅休兵走向曝光 | 國際",
+      "url": "https://www.setn.com/news/1954952",
+      "domain": "setn.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9iYXJ0",
+      "layer": "reported",
+      "title": "লক্ষাধিক টাকা বেতনের লোভ দেখিয়ে ৪০ লক্ষ টাকা প্রতারণা , মস্কো থেকে ফিরে এফআইআর",
+      "url": "https://bartamanpatrika.com/news/fir-filed-after-being-lured-with-salary-of-rs-40-lakhs-fir-filed-after-returning-from-moscow",
+      "domain": "bartamanpatrika.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": " 【 空军运毒案 】 戴维德潜逃印尼期间 疑获  幕后军师  协助躲避追捕 | 国内",
+      "url": "https://www.orientaldaily.com.my/news/nation/2026/12/13/870088",
+      "domain": "orientaldaily.com.my",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "News1 | גל ברכות חם ללפיד בעולם עם סיום עידן נתניהו - סיכם להיפגש עם רוביו והוזמן לאמירויות",
+      "url": "https://www.news1.co.il/Archive/001-D-527742-00.html",
+      "domain": "news1.co.il",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5p",
+      "layer": "reported",
+      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+      "domain": "israelherald.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9mb3Ji",
+      "layer": "reported",
+      "title": "Касым - Жомарт Токаев сменил послов Казахстана в Армении и Бразилии",
+      "url": "https://forbes.kz/articles/kasym-zhomart-tokaev-smenil-poslov-kazahstana-v-armenii-i-brazilii-1216e8",
+      "domain": "forbes.kz",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Президент Туркменистана помиловал более 190 осужденных",
+      "url": "https://www.interfax.ru/world/1135168",
+      "domain": "interfax.ru",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Faustino Oro , el chico que sigue mostrando facetas en su evolución : aflora el  colmillo del campeón  ",
+      "url": "https://www.lanacion.com.ar/deportes/ajedrez/faustino-oro-el-chico-que-sigue-mostrando-facetas-en-su-evolucion-aflora-el-colmillo-del-campeon-nid11122026/",
+      "domain": "lanacion.com.ar",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3J1c3Np",
+      "layer": "reported",
+      "title": "Развитие в центре повестки -- видение Си Цзиньпина в отношении глобального экономического управления _ Russian . news . cn",
+      "url": "http://russian.news.cn/20261212/13edba14678040a0aa0da69a1164dc0c/c.html",
+      "domain": "russian.news.cn",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5j",
+      "layer": "reported",
+      "title": "AI基建热潮遭遇现实考验 得州近七成待接入电网的数据中心尚未找到客户 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261212000251.html",
+      "domain": "cfi.net.cn",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Un bronce de alto nivel : Mexicana Daniela Souza vuelve al podio en China",
+      "url": "https://www.excelsior.com.mx/deportes/bronce-alto-nivel-mexicana-daniela-souza-vuelve-podio-china",
+      "domain": "excelsior.com.mx",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Judo Milli Takımlar Teknik Direktör Mesut Kapan : Büykler Avrupa Takımlar Şampiyonası  nda ekibimiz ncü oldu",
+      "url": "https://www.aa.com.tr/tr/spor/judo-milli-takimlar-teknik-direktoru-mesut-kapan-buyukler-avrupa-takimlar-sampiyonasinda-ekibimiz-ucuncu-oldu/4156371",
+      "domain": "aa.com.tr",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Uzbekistan , France consider creating digital twin of Trans - Caspian corridor",
+      "url": "https://www.azernews.az/business/268984.html",
+      "domain": "azernews.az",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9tb3Nw",
+      "layer": "reported",
+      "title": " « Человек ответственен за всё »: подольский театр показал « Плаху » в Москве",
+      "url": "https://mospravda.ru/2026/12/10/89013/",
+      "domain": "mospravda.ru",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hZGV2",
+      "layer": "reported",
+      "title": "România și Kazahstanul discută noi proiecte nucleare . Cooperarea ar putea include reactoare modulare mici și livrări de uraniu",
+      "url": "https://adevarul.ro/economie/romania-si-kazahstanul-discuta-noi-proiecte-2578071.html",
+      "domain": "adevarul.ro",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9tb3Nw",
+      "layer": "reported",
+      "title": "Итоги года с Владимиром Путиным",
+      "url": "https://mospravda.ru/2026/12/10/89206/",
+      "domain": "mospravda.ru",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Τραμπ - Ιράν : Η προειδοποίηση της CENTCOM 13 ημέρες πριν τον πόλεμο",
+      "url": "https://www.tovima.gr/2026/12/10/world/tramp-iran-i-proeidopoiisi-tou-centcom-13-imeres-prin-ton-polemo/",
+      "domain": "tovima.gr",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly92aXNp",
+      "layer": "reported",
+      "title": "Home - visionmp . com vision mp - Vision MP – MP Breaking News , Madhya Pradesh News , Live Updates",
+      "url": "https://visionmp.com/page/250/",
+      "domain": "visionmp.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Erst ein Drittel aller Länder Teil der UN - Wasserkonvention",
+      "url": "https://www.stimme.de/leben/technik/wissenschaft/erst-ein-drittel-aller-laender-teil-der-un-wasserkonvention-art-5245471",
+      "domain": "stimme.de",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hc3Rh",
+      "layer": "reported",
+      "title": "Достижения Независимого Казахстана представили на республиканском форуме партии « Әділет » ",
+      "url": "https://astanatv.kz/ru/news/185471/",
+      "domain": "astanatv.kz",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9rb3Jy",
+      "layer": "reported",
+      "title": "Путин не смог вспомнить слова гимна России",
+      "url": "https://korrespondent.net/world/russia/4936113-putyn-ne-smoh-vspomnyt-slova-hymna-rossyy",
+      "domain": "korrespondent.net",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hbHF1",
+      "layer": "reported",
+      "title": "الإمارات تطلق تحالفاً دولياً لتعزيز هطول الأمطار ودعم الأمن المائي العالمي",
+      "url": "https://alquds.com/ar/posts/284948-uae-launches-international-rain-enhancement-alliance",
+      "domain": "alquds.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly92ZXN0",
+      "layer": "reported",
+      "title": "В Сенате США определили преемника Дейнса по Центральной Азии",
+      "url": "https://vesti.az/v-mire/v-senate-ssa-opredelili-preemnika-deinsa-po-centralnoi-azii-634324",
+      "domain": "vesti.az",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Итоги года с Владимиром Путиным - 2026 . Главные заявления за четыре часа",
+      "url": "https://www.kommersant.ru/doc/9168246",
+      "domain": "kommersant.ru",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
       "title": "Opinion | Trump’s Big Move in Central Asia",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWUFlNMXo2cEdsM3ByYXhieG9iNXBZbndmeWgxQXMyNVNCWkFQTnpvMElDRGw0MHBfVjkyc3gyQjA4azkzUWxzanFVVko5YlJ2aVRWclo5OUxNWjQwMVZzdkJiQ1h3VnEtbUNCVFZadEVNSEpzRVNz?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.008Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "G20 Summit In Miami Offers Spotlight For South Caucasus, Central Asia",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUdCbVlRY1ZUSGlSendrZ21Jb2MtNWY4RmpvVlUyMG1kaWQ3TVk4N3ViWTJPaXUxcUhLdkF6ZTNVMFJnelM2amxDc1BNUDR1RWxSQTY5WDdBdWlXbEk2OWpKSlFVSUc5SGZWSmVmRFJmYlRXSU9VbVF1b0pPLUtmZHdyT25hZ9IBiAFBVV95cUxPdTBLSDVvcG5ZdkhjU3l4TXRiNUVzNjVoTlFkNDFKQWRxLXNSTmNtRDRwOHdPZjlneFBEZUJNdzNVeC1zVURCZVVjZC1iOE5TSmZ5S09uVHpMZW1CdmZXRWdIdUdrY1JOdWN3NjI3c3hCZUdXbFVzNnF0aFVsaGlkMkp5c2psUUdC?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -25,31 +337,23 @@
       "title": "Today's top news: Afghanistan, Haiti, Central Asia, Liberia",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzdFMEUwWk94MWFVT0M4c2otRkQ3cUFiZHQ5T0JtU0ctZEhaLUxzVVZheU5vLXFxQXFMdEUyeHJ6WTN4ZXNrQ19XcWdORkRhd2lLTERXckV0VHBYTkVfM19hQUJ6czVVTEdOOHNxZ01WamxkSm0zejNYUEdpeWtxNEg1SUxjMW4zN1E?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Central Asia celebrates Uzbek chess champ",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yTkNmSVFyb3l5N0RYY1ZxdWJRdmVWQ05xeUV1VTdfNjFWbEpYeFVXbWQyd0VTUDZqRXE1ZlN5WEttSXFYMXBJNXhXdkhXU2tZb1BJVXljTzcySm1IdFVTWjB1Y3lkRERvSnNGMEVGR0ZoQQ?oc=5",
+      "title": "G20 Summit In Miami Offers Spotlight For South Caucasus, Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUdCbVlRY1ZUSGlSendrZ21Jb2MtNWY4RmpvVlUyMG1kaWQ3TVk4N3ViWTJPaXUxcUhLdkF6ZTNVMFJnelM2amxDc1BNUDR1RWxSQTY5WDdBdWlXbEk2OWpKSlFVSUc5SGZWSmVmRFJmYlRXSU9VbVF1b0pPLUtmZHdyT25hZ9IBiAFBVV95cUxPdTBLSDVvcG5ZdkhjU3l4TXRiNUVzNjVoTlFkNDFKQWRxLXNSTmNtRDRwOHdPZjlneFBEZUJNdzNVeC1zVURCZVVjZC1iOE5TSmZ5S09uVHpMZW1CdmZXRWdIdUdrY1JOdWN3NjI3c3hCZUdXbFVzNnF0aFVsaGlkMkp5c2psUUdC?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Taiwan’s economic success masks a growing sociopolitical divide",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2xYa3RsZWFfWnNMUGZHWkNWTFB4YWY2UlVUYzVCX1F6c1RBRWlSSHhtMFNsRkRPNlB3SVlKejBVRzJBenZVeDFBS2hVc3lSZndkUXZ6NDZkQnpRd2piUW1rcFVSQzBBUTlid2hTZWRyaDJVdzVINXZaMF9xOVRFc1pHUEc2a0dqUXZ4UTJxUDR1Mkt0Y0t6bGpKakMyOHU1UGc?oc=5",
+      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "eTIR rollout accelerates across Central Asia and the Caucasus",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWoxbjFtSzZwNEVaRmw5dVVpZnY4VFZLM25DclhaNlBsX0FZRjhnWWNPblRZRXZoQ3daY05TZGwzeG9WT3BKcW15RElPR0JHVjNJSU5hb25DaGVEQlpJeFpEUHFfbm9jLVBiUUZRMVotX2JMU0l6aHdaVlVQaGdrTVI2STFJSWJ4M2dFTFJ4YUZGY19nZjZ1OU5BbEdwMHhJNkhN?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -57,15 +361,7 @@
       "title": "Central Asia Must Turn AI Adoption Into Lasting Economic Gains, Study Finds",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR2VScmNnV0RZeWJ6UUdrak1HSEQ4TjliQlNwT3FocENiRk5FR1BKaEo0eWtaMXJtalZYOF80WGNhMzNEUDVXdWhXLTZJSVBwZHJOdFRMOW9iSm44bldSOUlDMm05Zi1PUjdfZE1MZ1FLOEM3NnFNaFRHQjZub09uSDR2eGY3N1dhejMtdmhnSXB6djVkeHlkMzg0QTgxeVZVZmRCc3lzR3ljM1U?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Uzbekistan upgrades heating and widens access to early education with World Bank support",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1hBN014VmZVRXV4TXhpSjVndmlLOERUeUhUY2xqekVLSE9EbjdkLXB3VTNpVUQ4UGVwV3ctSXBEMHRwbGpCVGxoR1JLc0JTY20teHA5TmprSjhxQ09RODRPUkVZOVJrakdPbkxmSlhTRDc0SUY4WmF4bFl5MWhIVTZQaGR2RXExRE5qbUgxcmhXbW9h?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -73,31 +369,15 @@
       "title": "UN Warns of Persistent Terrorist Threats to Central Asia From Afghanistan",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSENVaDRJd3ZRcTJlYWE1RU1KeVlSQW5DT3FJZG9Ob1djdGdPdE1UWG9iZHFOempRbEpyRGw3OWVKQ1N2bmh1VkF4VHBkYkN5WlcySHZyR29yNndXRHNtVVE0LUtHb2UyMkhiMXUyemdBbnhhdjZJdEZwVVdqSXhzeGtmY2doNEdVbnBXU2ZzczQ1SHlWRDB2NTlB?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "IN THE NEWS: Times of Central Asia: Senator Steve Daines on the Future of U.S.–Central Asia Relations",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnaGhTemF5WGFhZ2l5T3hFaGVHQkdIMVA1MTZaNnliQS1mSkh6eHRpR0xzcm5ERVJEM1RrNVRoUXdFbHJwcWRKbXpuNEhESXlLOVowdkVmM2ZaazJpUndSTHJJdXVYdElYQ1lXYkhfTlM?oc=5",
+      "title": "Russia is turning migrant workers from Central Asia into a resource for its war against Ukraine – Sybiha",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWE5NSVliQk5GXzQwQnFEWTBQMVBtMHlXTVZVeVV0SExCUUg5LUhlSzJLbW8xZGd1amRjMjNBVWJvQ3ZHM0ZxZDktVjZUajFQd2JYSW5CNVh6N2YwLWVlWVVMNGNaSE1oRFQ1eXNmSG4tM2NkaGhYc2VvWFBSZUFtVHhqQUJEanVIQzE1SmZPV3ppSlB5YU1PLWFVWjU5R2pFWXNva0t2UXQ1ZkoyUVRPMFR6MThWUmZ3VnA2VlhWeC15aEnSAcIBQVVfeXFMTnRNVHhqQ21zODhRTGpXVVJjQWpsNTNkVURrMi1fMzh2My0wdG9rZlp0b09WZTRnS1RCRWFqTEdNX1Y2bmNQMndyQTNxT1FleGo5MC1wUmZkY0JENUZreXFGdXFBWkFFeVVGTFgtRENYVWxKVmtlaDZTLWhkQ3VmT2FxdlVwTWZoMjVUNjYtWlNBWXFwdWREUkFkaXItRHc0ekltZ1BXQ3h2Ujgza3hIc0VnbjBnTi1VNWN4Yk11OFd5ekE?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Kazakhstan wants to build more at home. Israeli firms could help- opinion",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybGNTUVF6dDBZTXBrOFhwbV9HX2Frd1d1UVcxSklZQ01TSkR1OFkzeFdvNVppTVdneFVtWTF6WFhfanh2bzBOd0pfclFqZnZOaW9zQW53cS11ekx3NjJQdWE0dUJmRWtxaVpYYw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Uzbekistan Seeks Stronger Industrial and Climate Security in Central Asia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDVvRFhCZXNnREtBMWpLZGVNUVlHOUQtNGt6N01HUk80U2ktT19PWEp4aUstQmhOOHlWVEVBZ0E4a3pCWlloTHNWbzVSSEpMODRsU3dEZk8yYl9xVVg4UE1oWFo0endwb1FHS1kxemxIMlBDRDhPejlHTEFMQXk3Y1AyNEJ3ckFpeHZNdXFTcFc5bGFodFk2R3dXWW93VEpOZG9oR2ZnTHluMkRNaHZn?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -105,15 +385,47 @@
       "title": "Central Asia Wants U.S. Investments. It Is Less Sure About U.S. Conditions.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWU5TnQ1ZURqcC1EOFoxaU1CNnYwcTg5c0YwakYxUW1vcXM0N3pIb2s4SjhobGFxTThXYkFxTmN2cG9oYlFYTFZoaVI0ZXpRUnVCMzJ2cTk1c2l3LXFDUDRaOUVVdFJYRzczRFlCZER3NHp4X0RkV2xRbzl2MktWV0dhM3JLeHFNbEx0c2h5YlBYTVRMcEN3aW1uQV9xM0U?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "More than 23,000 natives of Central Asia have been killed fighting on Russia’s side in Ukraine, with losses spiking after 2024",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PSE41eGFQTEtXRldXZjhLaFUtVWtXQkhoRk9IcFh5YURqeWltWE1Kelh4eG1UdVlOODRPV3l1QWRxSXc0a0swbGxkSQ?oc=5",
+      "title": "On eve of G20, Miami business urged to take stock of ‘once distant and unfamiliar’ Uzbekistan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDNfeHhMNHBzWGkyeDdxV3J3ei1PVFVJTTBhUTJycWs3bmM1cUxQVHhuZWNwcDhaNTl0dkFGM0tkMFF6V3A0RVNNeWstNWtFSlIwV2VwbmFsaHdreW12aUlhLWNsbndaQVhxU21IQlRmSTM4dGRTclZDLXhHRVdvczlMQkh2RFR1TU5rcnJmUmhCSVM1NHQ4aTlpUndfOHY2emVLSUdMNTZqcG8xX2Z0YTlXWTR1Ym90WVlV?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan Joins Artemis Accords As NASA Reaches Record Signing Year",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUxIUVFCaWZkSlpUbWktM2pYaV84ZFhxUnlDOGxPd2pKVm5xUzdHci1WMldrTHRlWmY4aEtlMTFKQnFNZUFRaTlWRGo1bVBZeU9MZFdBNnVIYi1ncUMwZW5vT20za0o1R1FySDhwMDlKUzRwOUNGZkNaXzdKMkxXdUpYdzJKMFRNN183dnBHb3pJNDdXeHU4cnNBSmZoaTU4U2ROckVMam9Xdmp0?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Langkawi strengthens international air connectivity with new services",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGRpWGtnWlp6b29hUGRJdFRocG5VMXhVV3JPMG5lbXZYbTl3SDVxVV9HNW5qdzh3SDFYRVNKYnl6dzZ0UTFKX2dSd3FycE5nYnRnQjBTY1pNT2JoVGN4OU1HMTdOYjZTVlhPR2ZXQ2NlcTJCVmF2S2xWczZYY3VoZUNJRWoxOTVSRE5oWkhQNDExdno0c1AyNmVHc0YxUWFzSEFOM1YtOV8?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "US, Kazakhstan discuss economic, energy ties ahead of G20 summit",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUxGY0tpc3RFaG9aM0NpMXktWDZyd1ZWMkh2QVJkdmoyMkxtVzMwTWl5QjZ4Q1Q0V09jYUZLRUx6bl9CNm9tbkNJT1lmektTUEd5SUh2Tkt3dS0yYzlxVVQwcjVicTB3YXREUGNyakp6WDhEVXliZW1IbDJLdnRPVWd3RkNzLVdkc2lBVWdjeEk2NUlwTElTR29DUVdxSElfWE9XN2NBcw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Tokayev, Rubio discuss strengthening Kazakhstan-US strategic partnership",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzRuLVA3TUlKV0NWTGdYMTN0SV80RFI1MG9OeTVfLTNscWRkcG5yaDFseEV1YWVRZWpnM3VJOUZHU3FGRlpkTUhZbjI0THNPVmV2Mk9lbFluZVVYaU5adnE1NE5nWDdsVUg0T0tUaUMzcTNsLVgwUkhKUGt6eTFPZVBSUmxoR0laS05JaERnNjZ4Nm53MnRlVlktQTRJbDhfam9wclBOY2zSAagBQVVfeXFMTWROaUYtdU01bU9IVHltbmRsZXhfZ0RYYU10WlVfTzVsZ0ZYMi10ekNhYXhqaDRkRDdOUFNxTS15NjZQN1VRM3dhWkVQYnBOamxGWHdZSVJhLVo4MEtaenBLbjdCS3phcXdGTnVhX1BjMEY4dTZWa0toWmdhMVVrc1B3LWhEYWE2aUdfWWpxZVFGdTk4clVZWVUxaS05ejlBQThiaTNNNWNK?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -121,47 +433,55 @@
       "title": "Turkmenistan Ranks Last in Central Asia in Sustainable Competitiveness Index",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWtFNkx1NnRtYjI3QkpGZXFTUU9iM19DWXB6bXp4NDFXZUhXaGlOSElhTnJ3UU1ZTy0tV1F6c0NFRVhDeVZYZ0RKNXN4cnNHNXNXT3BMQVVyN1FTV3ZTWVYxRFpiUVhpNExZZGs1WE9UUTBFNUZZc1V2aXdndllSVGhPVGs1azJDaFhHYnFjT0U0SkdSNFhqQWhpN0RVdw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Turkmenistan Rethinks Neutrality With Central Asian Friendship Treaty",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3ZKV2xjaTdTME8tbWpMZ1FvOTlYUmhVRUJNMHlFcHctc2dJeUxNdFFYOGlKWXJCOFlLX0tyVEdWbVZPelNwa2ZqWUFYZ25CNlZUamdiTmZDUVhVamI0aUlyZHZTMEFZaEx2TFRGTUdGRlVmTFN4d05mbHNuaDJRZ1pkdF9EV2ozRmNxQUhqTElRTnMy?oc=5",
+      "title": "From neglected prodigy to world chess champion, Uzbekistan's Javokhir Sindarov hailed as national hero",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZVdnOC1Rc01ZRld1ZHpRMW5RaXVZdVRndW9IQV9IamZTX0NBVk44UGc2Z3Z5STgydEtwUmpIc2FmbWlaTzJDTlItelZvYzdBV0xwVWRMSzlhaktCLXpGam9uTFNiZmFUSHpMQV85bk5ycHZHNXFHVzItT051VXAzVlY5by1LUVVrc3U5ZFJOTnN1cWhLLVRTTVZQaEtjNTItd05HNHBiaWY2cmQwd08xbEJ6LWlRbk5mVXg1Tm9OUkQxNVNLR3VIcw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Uzbekistan’s Javokhir Sindarov Wins World Chess Championship",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlRsSjBXUEp1aUZVbk5CSUY3OXY0MVBzNFFyNGJwX0NJNkNOVThtR19HRlpKcGhsaTFnYmNOdGxOdUk2UzVNUFN0NERCM0lhMWxQUVVjSTV5aTNrMzk2Nkl6SzQ5STVmM3FndUE0TThHcElFTkIxVWt4a2RTUUV0XzNBUmplanM?oc=5",
+      "title": "Taiwan’s frozen $14bn US arms deal hangs over Trump-Xi talks in Miami",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXA1Y0NsbnRYcWNrdXk5WXBzNTd5OUN0Y3hjZGlMSXgxZElfY1pNNFN3QWhZbzFnX3FvdUFDaThPVWVIUDMzWTJJX3BtVmdic29VMC1Bci1NVVIxWDhfb1Rvbk5fZ205aWhJLW0tSEl3OHQwRUpVSU96NHpWdDlaQ09HbW5KUkZ2QnpsdkNDTGVvN182bWdvTS0zUVQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "What the G20 Offers Kazakhstan and Uzbekistan",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVQUVZclZKUHhBbUhnaElwOFhwdUFOYzNnWjE0STVXU1dQdy1ZNk9pSEF6REt3S3paTTN0dVk4emt1emRYX0xQRHQtS0NQZUZBSlNBM2NPanlJa2Jiekc2ZkVIWWM1T3hSdmRyWUl3eVpaajdN?oc=5",
+      "title": "Earthquake kills 16 in China’s Gansu province",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWUJRUHZoSXoyTU9oMmhVSXZ6YXQ2X2pkbWhIUndiemF1Vno0Vzh4aVp1ZDBJTi1UWUhrV0ZZZUNfc2Y5Y3dJMmlFWW1tUF9nNzBYbTFkRzBpZXNTcS0tSDBVYUIxMXhVVHNza3Noc3owb2ltYWg4QnBrMVVZZw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Kazakhstan’s Population Could Reach 27.7 Million by 2050",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3hfVWZnQ3pIX19uMnhuYjlQRkQtSFBZT0EtbnRtRFdTN2lLMFNrX2RGY3RzWmZrSnlld1RIWnFHckdkajhGUTdKNkJHc01BQjJPNW5adV84Xzc3bFJPcUFaTTFJR3B2VnZ3TWhDRENGYWhkbU41NDRQb0pPdmFDVEZ3?oc=5",
+      "title": "Tokyo braces for war, Seoul reaches for peace with China",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTRBNXlldEtTZDI4TVJSWGpsSXBienRVQTFPcDBFcXNaSHlLaEZadTE0YzZab0VvMV9wREptdThoczR4dVg0YkN1ZGNEbDJ6LW5EVVdyQmtERENJMkEtUEQ4NS1kTG1RelJKUlVXUjZCd1AwR2h3SzZna01JZlRweDIxdWRBaVNSQWIwQg?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Central Asia, the Caucasus, Poland, Nigeria and the Gulf get seats near the table as Trump hosts G20 in Miami",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWU94RThodVNicHg4Zk9aYkpPOWp2dl9BNzNYWnY3N3hOb09LVHJENFR6Wl9sbzBFN1lmejRRT2pVQWR0VmRNdEN1NVNOV3B4VURUREFQaGROUUZOREROTnBpXzMxMTlmdm92bnV1RzVUYi03ZVVhbmg2bXFNb1ZCbFR2OGx6TWVLd2JCN0sxUTBUUUc0bGoyLUhNSl9SNllCZVVGZ0hXQlF4ak90dmw1YndHbHE4RDlQdTNLdTlSNVlpNW82dnRwdGRINVZLalJ1?oc=5",
+      "title": "Myanmar junta crackdown halts Thai border trade",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON05Qck1jTUxKQ05XTnVhODVuejlUcks5V01TeTA1Zk9CN0FmNi03eVQxVDBsbUVWMnJtdFA0eDBjQWhJQVItdWI1elIwaGU3bTFEbzJsZW5RcjdST2VIa0dzOGxXOUwxM281dkZXdHB3TklhbzFGVmV1bEctdExZakJB?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Uzbekistan upgrades heating and widens access to early education with World Bank support",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1hBN014VmZVRXV4TXhpSjVndmlLOERUeUhUY2xqekVLSE9EbjdkLXB3VTNpVUQ4UGVwV3ctSXBEMHRwbGpCVGxoR1JLc0JTY20teHA5TmprSjhxQ09RODRPUkVZOVJrakdPbkxmSlhTRDc0SUY4WmF4bFl5MWhIVTZQaGR2RXExRE5qbUgxcmhXbW9h?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -169,23 +489,7 @@
       "title": "The Gospel changes everything in Central Asia",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYW8xa2k3VzVSR0YteW9BeE90aTRNekc0M0dQSTBVZnEyOVdWYzFuN0JVS1gtYnBEQkNOTlhpbE01R2lsOWdjTjRiNjlUNDJua3ZNd196R0JiTTNMcFRIaHFIcjl4R2V2aTB5VlFFek5RTFRDNHppV1NqNEgxOGpmNVhrZWFVTzItWHEyUHM5V2ZUemNkLUdZeGhqUjh0dw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Missile War Monitor: Ukraine hits the plant that makes Iskander circuit boards 700 km inside Russia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORW9uQlZSWXdKZnBnejVBZVBtSlFBWld2Tm5keWR0cWZnaTJLRm51U2oyS2UzeUs3S1hHRkV3aGxNODN5QzZZdUVnbXFLWTFudklsOEN5WnoyZ1hrUnNmLVJRNHF4eW5LX2R6YXBlWHJPSUROV2lXeERmS3pDeEx6UWJlcUxVaFU4LUNpQmNlU09EdWN4Z0NnRHcxeG1QTE5LRW80VmxiLWJ0SlpDR19qV296T1YxYkZpbjZXRmxPdG1oX1B2a2c?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Trump Makes a Strategic Play for Central Asia",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3N4QjhMSE42aWcyckt0TE45aWtnMzB1VnZZek9tcS1lN0xYQWNiaWVaYzVNNXQ0bnZNaVNDd3lGSFl5NDg3M0EzQ3NseWpfcEQ1cUVGUWRKdmJsRXRrNndKUTRlTF82VmdaRUpCcHMwb2ZsRTFXeV9CMUxlNElQV01CMi1Bd1R6cG8zT1BoMkNudUI4ZHc?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -193,15 +497,31 @@
       "title": "1,700-Year-Old Silver Bowl From Central Asia Depicts the Tragic Fate of Greek Hero Bellerophon",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnBwc00wcDRPYmItUThGaXFQNFpMbktUdk1jajZqaWRtSzRscjNDMVhtbEdzcjhVdk84NEtfRDJ0MUFDV3pIQ2xHN3dsZ3ZFdWFpZkhONS0tMHB1V2EwQkhBU1dsdW5adVhNTTd3Z1pwVnUwSjV4T3RTM2VyMjJlMVdmUTVULTA2bW5yTGwzSkpzanJoNVdBYXdFV2xkZw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Exclusive | Central Asian, African firms look to Hong Kong for modular building know-how",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEU1NzZQbTlVWV9qWUNSLXhLcGFrWXpFczFMOFBac0VuY2NmQVQ1NUVaMmktRVNrZFEzRUVfdDUxLV9CdDBmSTM3ZWpQbmh1bHk1NHNmSkt2d3BrbXRLTm5jY2hlRVFmdm4tV2ljaENGN0lNTjl1ZXJEXzQ3U3N0S0JFb2xnbkNlZmo1UTAwLU5pRkFVUmc0WFJjUEZscjdxX0xzMldQVTRhZnpMNDdKX3p1V2Q1VFdYZDl4UHVGa1NkVXo0S01F0gHHAUFVX3lxTE5kRERucWwzMGdiODdnWG1MMTY2VHlDS0I4N0xZT3libVBzaUJiaVc5Q29JNEdUclBiNnE0OEFGbm1VWHEzeldqc19ELXo3c3BwODNMcHBjZk1BUVA4dmRhSEg2dU1ubnF5Z1FXVWloZGxacU1kOUtpSDBxN1RST1VHS2hoZ1RXY1daaVNuaHNKN09PSTI2a3ZJUTRrVmhybjAyOHRZenAxU1lvWjFTakY5YVFNbUg0ZnhObnpVM041M3BWMDVudDA?oc=5",
+      "title": "Iran’s Araghchi blames US, Israel for insecurity at sea on Libya visit",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmluUUx5dlVzRzhYSHV2cDdfQV95Y0xLSkdCUlVKNTIwSFpLNGdGMlNibnFoZDVqTXpTUHh5YnZUQ3A4cG5Sb3A5UHY1dnpubGdDLVhWR01ESWN3b01ObGFrQlY3MUZzUFZGSzFGdkZ1bW9SQ3lQNUlFbGlyUXJSeXRGLVhORVZjY1FZRkFuVG5RRUZHV2lCdV8zUk9kdw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Thai investors collect $1.60bn in Vietnamese dividends",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3JzMy1ZaUtSOEtQTFJtZEd3RTRZejVPWG0zOTZkcUlMZ1Vnb0YxSnk4VGFxMmNtSnczWFRxbFJNaUYxOUdvckxvUFZ3MFBkLWRkRks1UGhrWjFfNU9MSXA4eVNDS0gxSXdvZVZnLV9oT0VJSEpnbWlsNmtxVUpUUXo0SEJ4MXZSQlE?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Japan’s Tokyu Construction acquires 25% stake in Nusa Konstruksi",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTl91NVFCdVg2UWFmS1Y3VXNqR1RyRlF5czVNNkRQYUNXTzA2UUtYaXdpQWdDZVhqa01uTG5aYmpxTm5nT1BGeFRYbXF0cTdpRFk5N1JiNUk2OW5tZGZhOUY2VUhmNnd1enhqSW9BaXAxQlBiV2p4dzVDYWh0UzBWUW15ejA0LU85XzJtejBEVjd0RDVCOGc?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -209,79 +529,23 @@
       "title": "South and Central Asia Subcommittee Chairman Huizenga Delivers Opening Statement at Hearing on The Rise of Robotics: The Next Front in the AI Arms Race",
       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNUlVmTmhYWWc1SkktUUo5SDBLUDJqb21wODJVM1ZGQlUtWHlxQ0tES2hmbHVyNG4tS3VuaWhwbllMaENYRXNmVDI1RHNzcURrREpoaDZoUEpuNjFqaEV1aE9nUFRNYUxURkh4Y3huNk1fOGZjcHdMV2Y4THVLUXFzSm1YYzRpbVZzbWNSdlp2V0JGOEpiaE1WS0pmXzI1NzhYc1VyTE5fQW5WSE9IRkgzVTdCQ1pQSGVyRGRiWTJQWmthTjBpMnpIRTZQSjc0VnM3blQ3X3ZiN29lM2dWRXo3R3JiWjBpbjZlay1NRjJjakRvNnluaG1EczBFSEVJcDZjR3JGRjhjQ1ZXNy12b3lnd3JiWUNCRFFTRDdsYWhNSW12WjNDZzV2aDlDOA?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "What the Miami G20 Summit Could Offer the Caspian Electricity Corridor",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXJvMTdPaTJEeXd1djd5YlJSRjZYTDZJVE5pVF8zSWhmU05YRW5mM2xURGhMTnlsM1MySmUzNEtST1Q2SmptZ0ZFNFRvcVVZX2NQZFJrNjBzV3lHZFlxUmxFeU42dFpLaThYNXNjMmdsTWNjN2oxTW50ZmNqcmNDaDRaVTZuTlluU2ZWN19QN2lDLTU2enc?oc=5",
+      "title": "US, Uzbekistan discuss nuclear energy, critical minerals ahead of G20 summit",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcEVWUE5rSHpSYkFnT0kzZmFFcDVMVXB1a291eDJPYkY3S2JweDYwYmcyMWtxdU5ZVVlhbEJlU0E1Mm1iZFVyT1A2RzhNSjA5RENTX3dWVWczOXpIMG10bzFERzB0TG15SHRUOVgyYzhTT1JLR1JPYndkd1BjS29zVHRfMEtCVGpsOHRpOUloMEhPUlhRZUFoRTZCRFp0X2xNZ1BkYld6bTBPeHNnUHJCWHhkX2RPZEU?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Kazakhstan and Uzbekistan sign the Memorandum of Understanding on the shared Pretashkent aquifer",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFdJaW1ETUtmRVYxQ1A3VVZ3S3J4RXJQSE5seVc2N1BiZG44cUpPWjBkU00wYTBkWkdiYkw1bVR6MTViWUFXaUNkUWxIeEhzaVVXOXZqYVhVcG5nQTBWeDRxdEQwTU1rd1JPc2ZTSUpmMnRrOHhnTVpsSnIzUHRhVGlCdnVaaEhCalFYRXFPNTZwSTB0dXZCRmVwZEVfRDd5MlF5THQyalp5ek9KbmxJ?oc=5",
+      "title": "Laos and Cambodia eye $700mn trade target by 2030",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZy12VVFsd0ROTlpaNGVCX3RCeUc4RGZROXZJTVNobmx4UmdlWkpVeUE1THhHc0Fpb0praGxSRWJhbGFQYkZmYkhGZWVnMGxTdUVSbHFsM0xzSEEwUkR4SmlwMXJJcUMxV1IzRUh5c3RuYkFnMHJsdWZHcTRzWWdJX09XRQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Foreign media on Kazakhstan: Kazakhstan backs civilian protection declaration in Jordan; construction of 1st nuclear plant to begin in summer 2027",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZTh6SDd0cGdwTVZWLW11RVRONmhMb2lYTkxnbjk1aUtfMkhVdmJtLWFlRGhyblRnNVBIbnhxZnJQNkRGc0ZISzNzd3M1LWl4RV9zWDhJV28tUWRUU0R5SGtia2VzZGRoTkJ1YkZOdzJmNFZQZ2pMM3M2elEyQmVxM3NNWW9DTXBPWjhBbWIwcUROa0p0V3VVWGRjZGNGWG5wTmduOWdQbE5Pc2xlSzBCNUozOUdFa0hpMlQ2UnF4c2VzWnpqQjlab01iTnYzeDBUa2xxcTdlS3pEVzhpcm1IZ1IyNy1VZlF2a050WXk3SzB6LVJQTEFnU3dYYm03MVhIMnhydjliTDlTZ9IBigJBVV95cUxPU0gxdjJfbnR1U2owRVBSZ09hNEpTRkh1QjdkQkJtZm1CM0xqNjZaaHBlYnE1TTBMZ3dydDM3d3JPbHZla0pBTzVodnhHWlh5dXh6NVN0eHRlLXlIQzh6eV9qek43U09uTkNHX1JyZ19leno0ZzBxTmNBemFoU1B6VmtZV0tKV293b2huZ1o5OWdiS1VleDhXX09hejFydHRGYXpIcjltTHFuQVRxQV93WFRtNUMwZm5IUmVwRVRpZnVKSHh4M1kyRTh4NVJlUVdqbGJ5Y1dOQlM5M2FXZjRZdXJ2WlZjd3hkTDI3RzhCTWFFa3k0eWZHNGMwak5Cbzg3b2pjOEJsTkdMdw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran completes Belal gas platform structure, plans 14.2 mcm daily output",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmJRVHZCXzlsamc4VjR1Nk81THF6aVF3Um96QXBLV1hqV2dtMXhMYlBTV2F1bHBkNVlpVlVRYVc5Z2V1MUNqYUQzaDNXbWtmckVvMVdHdERNLWlDYkpzWk8yeHJBMGY2MmRKV0ZBNkgzUmZaM0F6OWdnOUxhRExjXzBRN3FFcXpla1NPRWExODJPcDJEZnJMLTNlN3pmVGFvM0E?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "China, Central Asia Unveil Nine-Point Plan for Closer Local Ties at Nanjing Forum",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZFBqbHBYd1YyQVNfWkFWZ3hBNkxPOE9aX3Fuak85Rnhla0NxeE1wRktSUGVqbE1OZmdWVVFXRXNtcVdfNnYzUklkMVdqaXJzdl9QNUZORDlpMGt3dkEwNDBSOFVXZWJkNTQtUnpyZmhOOURFeG1MMEZnM2NKS0h1WUJWUUE3QQ?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Inside Asia’s newest dynasty as leader’s daughter named party chief",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlZJNkF6RWtOX3NPNjhQUkw1ek5qeWwyS05sUU1QNzRPVl95V0lpOWI4Y1E5Z21vanIyeHQxX2duZWYzcWhwamRBUlI4RGNldndDRnV0YzJISmZpdWljZkRUemRZd2dRTXBDSDI2R291RnFibXBiZ2hLaEYyeHNKXzN1eWwxOWo3MVk1ekVsR0RsNVExM0d0OWtpeTVKLTk4eXVES2VPVFBkVy1sWnc?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Uzbekistan At The G20: Expanding Its Global Economic Engagement – OpEd",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlZPR2lwbXAzbHdyaHV5SEpZLTJ6Xy0tMDhyVWpVWkJVdmhqNm9xWlI4cXhqaXBabEtqdGpFbVM4dElzMlV1eXN3UGsxeC1Zek5EcEJfSG1rSUpsMGo4Q2xXa0ZXdkx2UzJha1ByYWRFOFcya09rRlBvbWFVUlJUaUR1bjJkOEdTT3VrZDRSVkhPSzZrbUpZbl9yWUlLUGtSREFfdU43UXcwQW8?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "AI Opens New Chapter in China-Central Asia Ties",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uQ2dmZUNqanI4VDdDb2pJRHZBUkozQmpZZ1dOTXhkcnZhMGtMRllQblhIOHdWSHJZZVNmWEJVb29yWG56YTd5RnhCX2hzNC04aGxIekRpMFREX1d3QUJGdEU3N00wSElCTHIzS3MyT1owNUd3ZXFKZ053Z2Fudw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran’s domestic gas use takes 80% of output as winter shortfall deteriorates",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTBIa0hzR2IyVzRVMGtIanIyVDdNTllQRUZiX0FJTG9JRFNqR3M0MU1lMFFUS05wMlFzWlppMzA1NEJjR0llTHdlRDdzZUpsQ1F6cWNuVTEyYWZyUjU2OHpYTm8xSTVXTnc0UUR5dDNQZXdwZ0lmcW5GVUlBblNkb0FKOG5WcHQxSGdlTDBITnZWSW5pb3l5Q3RuZ2V4R1JQaVBoTDNn?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -289,7 +553,15 @@
       "title": "Working Together to Protect U.S. Organizations Overseas",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Kekpwel84X0lKQkM5WGR0Z1FST0dNNWlwMlJwcXZRWm03MUFrM0l3ejZLUmdSVk5IRzZ2dWk3R2VxaU9weTNwcjZyYWR5VDcwS1dJUXI0MkQ5MUxKenhkbmlmQkh4M0VqTTRUa3Rjd19oZzZtOGhv?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Tokayev invites Franklin Templeton to support strategic projects in Kazakhstan",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFE3YmVtWHo0X0F2eTlpYUVfRzJWLXoyLWc5T1RzTUx0bm9GdVZoWElOcDMwQU1ZNDk5TnNwQmVIdk5lUFp4SjhiVFc1TXBkTGV0eWotd3RHRXM5eWJiT0J2dndOanNKLXF6X2xsVFZtWWl2TTQ1cVU0NW5POXppS1ZCRTZlZFVpdkxObld4TEd1RWJwMGxlaDBzZU8wX1U2aG1lbWhwOXhTTmNVbWE0TVJn0gGyAUFVX3lxTFBjRXZlNFpjT20zcGlQN1l5NmJRcEQ5dE02VFdNd0RRM2phNVk0amhvVVpoOWdHakdGLXFNMmVoZkZoRDZqTzcxMGpVZUlZa1dlcGk4ZTFyb25GeFNOWHh2QU5QNTRnOEVZclJHYy14RmNoMjAtM1B0Yzd2cENMeGgtUE1rUnZ5MDJtcEJmTUJ6WV83NzNQSHZnM3NPTU1FbDRjYXBsc3pTRW16OUtoRzk0T1E?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -297,23 +569,7 @@
       "title": "Reordering Central Asia: China’s Emerging Economic Hierarchy",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHE4dHdfZXAyX0t6em5HMXU0T0IxWFI5OFFBQXc1SDhTa0J2dVdSZXZtem9ibExYTHotR0Vyb2hFNXhQdUJMUnJUX0F0aDN5QktFU3Q1NVdFd1BQdTl3N1ppWVhTUHhIU0U4c1RPN3gzenlzbnF3eng4WW9PbTlrR2UxYmliZFJnVVVZRkQtc2d0RnpYYU9IR0p3amY?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Integrity Forum highlights achievements in cooperation between Uzbekistan, Team Europe and the UN on corruption prevention",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaE1UR3FhTG8teDg0T2NUcjJ3OVF4U2gxa29xVW9ONVBJZ29rNU03NHEyWDJ0RE9mQ3o1QS1ZM0NsbXFuZG8wU1JJNHpSX3NkVllTMFZxWVBIVWVIMTdvOTdxQVVSc2dKTC1FaWl2UDh4aWxJelZwaDB6MWpCT2tTWjZTZV9SdXdtX0JmN3dTNnJaa2RlTnZocHVnSzI3SlZkTDFtSU9xbW1KbEwwNzNRV0NGQS1qX3lNdTM4RE5Ca3JrX0VENHF2aklTbURBbVkzbmJ0WHg4LUJPbVN4TzhEZkxiOTJsWEhj?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Kazakhstan outlines five priorities for Middle Corridor development in Brussels",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPME9HY2NuaEJweWlXT3FUeFJKUVluV2xPRWRuWE1iRi03N0lkTDZiVFlCRjY2V2hBRjJCWWU2R1pwNWkxZ20wc0tQNVRLbGhLZTNURV9tU21vbGIzR2dHLTVkNTBPdmQtTWRPaGp5OHgtVkl4T3dGMlNpRl9WVFFiTGhuVzhzcThvOFljZE1rSGJNNG9Oc1ljMFdjQV9EV3VTWkIwR21rNFlPeG9uWWZXbkU1QdIBswFBVV95cUxNQ3NGS2c1NDR3RjRVZTFTbU4zZWVYaEJfUkpmY09Obm92aGpNWkZZRmhlRDRTQy1ZcDRzNnhxVGp6bVpNbEZObzV1TnlicWY1czRrVERIclRxN0plSkJWZzZ5WE9sV3N0Vi1tQUo2MnRMeFFtcl85cndzbUR3VWpodGVScEVfaGp2dThDbjI3UXA1NDFmTkZNRFZBbVRvX1YzczRKaWIySjRGQ2dpQ1VkR3RIbw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -321,7 +577,71 @@
       "title": "At the crossroads of opportunity: McKinsey’s next chapter in Uzbekistan",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3F4NjRQUGFHWDFINUZTUTdRcldWSFduckpKSURONjBzVmdYZFpieWJDTDhNUEpHdGFzMjFZT2JlSXNxbHFuajZheTRIaF85Vi11aldoX2c4WjJwT3FwZDdEdXo2eEViU0Y3RlM0eXltN1lMenllcGFXNUhnSEd2WG5mS3YwZGJVdFEzMnR0Q0RxbkJjdkdKY2EzTUhqOHNUUndaVVpTT3JvbVM5eU41Wk5pNjVmXzg1cF92dHEzQmxBUQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2026-12-13T13:59:50.009Z"
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan and Belgium put business at the heart of the Middle Corridor",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkNlYkdWejBDTkJlU3pneFRYemVaN0lrTDZ6eFdkcEdKUUQzR3RJR2RuRjhrSUdIQUdLMFZXY0FFTUtMMHlWT01OU0dVNmRISFpGczgtb3FsbEZCcjdxNEJjWklGUFFXRVR2SnFkOWtsZzVaQXJEdFJvTldkYXk3MmRWbmx3Z3NpeXgtdGZnS2IyMkZ5NXlWX05OWDVJY05CRjVaNjVnU0s4am9sY1V1WGhaZWFmNmJqbDNoMVR4Q2dfZGlw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Handbook on land degradation neutrality assessment in Central Asia: Regional experience and practical approaches",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm9vMG9vTkN1Ym4yQzFTVzJiU0RGV19SdTE2QUxFTWs0amtYZHF5STRKYzVhdzQ0OXMyUjJCbGJmNXUxZ2VaT1J6TzQ5ZnhhdVYyUVBxb0VDWjFOYkMzSnd4WlJsRnFJdjhlcHk0ZEM1UFc2ZWh0X0RtUG9zMlBWRlRIUmR4aG1jNE1zQ0dLSjZnSjJTdjNiR0hHd1BkbVlwM1YtMVEzckhTbHN2OXdGZi1Ddlo?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Ukrainian foreign minister urges global action to stop Russia recruiting foreigners to fight against Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RMU9rSEo2YmJrRHVxdDZ2VHhhWlpEM1JCZG1KTE9xc3ZzOG81RW1Yd2xhMVhZTm94dHVnY3dpV3hKU09peE9QcGwteW1wcVV3elpOcXJjUDYtV0lWUFFYVkx0THrSAXBBVV95cUxPRnRhWTQ5TjdZZ1lqUkpFbGZzQmY0dFBxOG9MR1FJUUpOVWxjRG1CWVFUQmdfUHZTbGVEcUJTd3dUTmNiQXBTYWF4Z2VkdmRpdktjWUpOMjlfUGRDQTdyOTlDbDM0UlA3MVRLN3VqbXFx?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Russia Is Exporting Its Fuel Crisis to Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3V0Q3N2Q0g4VDFnMTd1MnB3N3JPN2xtWlIwbzEwZHl5T1AtaGdvdkwybWlISHhpdE9RblZSb3FsRnM1VmdseG9WXzhIYjQ4dW9fZFlwX1ZhN3RmZ0xIVHp6bEJxNFhkci01VHB6c2hoWUZkMmxZZFlTbnZpZ1FOX2xIUDlLQXlfRXNGVkhRTQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Global and regional climate change impacted Paleogene mammal faunas in Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94SzVPaU1DNzlHT1ZFTUVBY0ZZSjFHSUFkVTRZbGY1MzlLNWtwMHBmYXBTc3dpVHI1dWFvTE50czBmQi1pWUQtNF9YdVF1VWROQUJrVzNBUEJ5SFhSRXVZ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Explainer: The ECO Summit in Tehran and Central Asia’s Search for a Southern Route",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVppNU9nbloyLTNOSDR6VFhWSG9vZUctSElxcnBuVTItLXdQV2Y0NExpNjN5Q29kMUFYZnFFa0VpUWpFMjNGYmFkaDd4Yllwc0RDd2R1LVVwSDVHSGRoeE5leUZhMWZtbHYyQVd3X0dGdnV2Z1hXMXNGRTBlSkEzcTEyTUVKbkFsMTI3Uk1zQVNYZjUtWUxfWWRnQWhoZ0FXN0JVUE1mWQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Saudi Vitrified Clay Pipes seeks approval for $24mn rights issue",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWlc0TGZuYm4xM19iYkVaWTE4d0g3ZEdVY1h4dWxmTTBmYmk1aWIyTWVaR0JwenR3NE1sZVRkYXNHSHZYSWdVeUJRTEhhZmxSQUZjcU1LOU9wbDVaZm96bXpoTG9YZVA3c1dkSS15c3Q5bkp4aWVNdzVyczNONFcta2RmWEpVd3lrcDVxYlYzblYxcnMxYVF3?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "The Foreign Ministry responded to a BBC investigation into Russia's recruitment of Central Asian residents",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZU9RNExuWmkwVDd4S1VRVVU4RkpBN1p2YmszRGFSTGQ3M25GYi10UVJYQUppdy05anN1Rmh1UkNxcVp0QXZJQ1Q0d0EtWTZqMW9GV3ZCaG5GWDE4RVZyT3NsSkNyUHRHNjBFVUo5TzVzWXBXanM1elRLNEZIMjVyTkZMbDBFRTZXNVRuZkl1UVpVcHBxSmp5cnRqSUJ2NS1BZklzWlRubG1rX2JZUVlCLTRBMnJvMGE2enJkTDBNQ1RNZmZRYzJTOWlKUzNLNFh0Y3V3TFV30gHbAUFVX3lxTE5rWHZ4UGdBTXg3bHh3eGlmNW16SHUwQ0gzdldvQzBVVzVPS3QwWE5IXy1EdkZYMFRVelRhd08xN3VaMXVCNmpZb3ZyMlBGeGFfRnFDb1U1ZHNXUUI5YUNpWGVDbl9fOHZMTHZrRHYzSW9RUXJuQ1F5dGVWNTBfM0tOcGdvNTRfWnBidzZma0JJZmFyVlRnR0dLSXJSNFo0M0VrWElfSDVZTFhHOHJLNWs4MG5VSGhHU2hCRWNyajF0VGhRZEdrd0pacTI1dUYwa1p6c3VKdXpTYlZ2bw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2026-12-14T04:53:20.935Z"
     }
   ]
 }
