@@ -1,15 +1,327 @@
 {
-  "fetched_at": "2027-01-02T07:36:23.715Z",
+  "fetched_at": "2027-01-02T14:58:05.315Z",
   "source": "GDELT + Google News RSS",
-  "count": 40,
+  "count": 80,
   "events": [
     {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
       "layer": "reported",
-      "title": "What Did Central Asia Gain From Its Higher Profile in 2026?",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMG9lZVMyNlhDTHJZRFozWTJHWW1uZVZLb2lGY2NyLTNpZ0tySkV4WDNHVm0xOVVCR3B4c3BTQnZzSEtRNS1QZ1lETXFVc1o2cUVWS2hBTmhibzVKSzNraGMxcmNzc1pFZTVhVDA4QmRhZmdWUkxJYkJpc0VUeXZVZVlVbWZHUQ?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "title": "Michelle Yeoh admits she still cant speak French",
+      "url": "https://www.film-news.co.uk/news/UK/131413/Michelle-Yeoh-admits-she-still-can-t-speak-French",
+      "domain": "film-news.co.uk",
+      "pulled_at": "2027-01-02T14:58:05.314Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "GAC Advances Its Global Expansion in 2026 , Reaching New Milestones – Thailand Business News",
+      "url": "https://www.thailand-business-news.com/pr-news/gac-advances-its-global-expansion-in-2026-reaching-new-milestones",
+      "domain": "thailand-business-news.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly92ZXN0",
+      "layer": "reported",
+      "title": "После Голубой мечети мавзолей Эмира Саада : эксперт обвинил Армению в провокации",
+      "url": "https://vesti.az/kultura/posle-goluboi-meceti-mavzolei-emira-saada-ekspert-obvinil-armeniiu-v-provokacii-639886",
+      "domain": "vesti.az",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Авиабилеты из России в Армению после новогодних праздников подешевеют на 44 % – « Туту » ",
+      "url": "https://www.panorama.am/ru/news/2027/01/02/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F-%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B3%D0%BE%D0%B4/3177039",
+      "domain": "panorama.am",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9wcm9m",
+      "layer": "reported",
+      "title": "Путин поручил утвердить национальный план по внедрению ИИ в экономике и социальной сфере",
+      "url": "https://profile.ru/news/economy/putin-poruchil-utverdit-nacionalnyj-plan-po-vnedreniju-ii-v-ekonomike-i-socialnoj-sfere-1942007/",
+      "domain": "profile.ru",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uLnlh",
+      "layer": "reported",
+      "title": "品德點亮生命希望 靈鷲山基隆95位普仁小太陽以愛傳善",
+      "url": "https://n.yam.com/Article/20270102847905",
+      "domain": "n.yam.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Serdar Ünsal ve Elnur Eltürkten Ermenistana tepki :  Emir Saad Türbesi Azerbaycan tarihinin bir parçasıdır ! ",
+      "url": "https://www.yeniakit.com.tr/haber/serdar-unsal-ve-elnur-elturkten-ermenistana-tepki-emir-saad-turbesi-azerbaycan-tarihinin-bir-parcasidir-2042200.html",
+      "domain": "yeniakit.com.tr",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9jcm9u",
+      "layer": "reported",
+      "title": "Billete más bello del mundo 2026 : diseños destacados",
+      "url": "https://cronicadelquindio.com/actualidad/mundo/billete-mas-bello-del-mundo-2026-disenos/",
+      "domain": "cronicadelquindio.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Туроператоры продлят проживание туристов РФ из - за отмены рейсов на Ближнем Востоке",
+      "url": "https://www.m24.ru/news/02012027/982664",
+      "domain": "m24.ru",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9lbG5h",
+      "layer": "reported",
+      "title": "Regreso exitoso de Raducanu ayuda a Reino Unido a llevarse el triunfo en la United Cup",
+      "url": "https://elnacional.com.do/deportes/regreso-exitoso-raducanu-ayuda-reino-unido-llevarse-triunfo-united-cup_590240.html",
+      "domain": "elnacional.com.do",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy52",
+      "layer": "reported",
+      "title": "GAC Advances Its Global Expansion in 2026 , Reaching New Milestones",
+      "url": "http://www.vietnamtribune.com/news/279539055/gac-advances-its-global-expansion-in-2026-reaching-new-milestones",
+      "domain": "vietnamtribune.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Туркменистан призвали не становиться инструментом армянских фальсификаций",
+      "url": "https://news.day.az/politics/1885471.html",
+      "domain": "news.day.az",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9nbGF2",
+      "layer": "reported",
+      "title": "Одеський підприємець незвично рекламує жіночі товари",
+      "url": "https://glavcom.ua/odesa/news/odeskij-pidprijemets-nezvichno-reklamuje-zhinochi-tovari-1166577.html",
+      "domain": "glavcom.ua",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Programmare le vacanze con lIA , così la tecnologia diventa il travel planner del futuro",
+      "url": "https://www.leggo.it/viaggi/mondo/programmare_le_vacanze_ia_la_tecnologia_diventa_nuovo_travel_planner-9980193.html",
+      "domain": "leggo.it",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "台中警界大調動 ！ 120名中階警官異動1 / 4交接 - 社會",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5690447",
+      "domain": "news.ltn.com.tw",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Khamenei , viaggio nel bunker : il rifugio segreto allombra del santuario di Mashhad",
+      "url": "https://www.ilmattino.it/mondo/khamenei_bunker_mashhad_rifugio_segreto_dove_si_trova-9982665.html",
+      "domain": "ilmattino.it",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Orta Asya ülkelerinden savaşın durdurulması ve diplomatik züm çağrısı",
+      "url": "https://www.evrensel.net/haber/6016611/orta-asya-ulkelerinden-savasin-durdurulmasi-ve-diplomatik-cozum-cagrisi",
+      "domain": "evrensel.net",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cDovL3d3dy5h",
+      "layer": "reported",
+      "title": "GAC Advances Its Global Expansion in 2026 , Reaching New Milestones",
+      "url": "http://www.australiannews.net/news/279539055/gac-advances-its-global-expansion-in-2026-reaching-new-milestones",
+      "domain": "australiannews.net",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9yaWEu",
+      "layer": "reported",
+      "title": "Туроператор рассказал о ситуации с туристами из России в Дубае",
+      "url": "https://ria.ru/20270102/rossija-2142981049.html",
+      "domain": "ria.ru",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly96ZXJr",
+      "layer": "reported",
+      "title": "Кыргызстан призвал граждан воздержаться от поездок на Ближний Восток",
+      "url": "https://zerkalo.az/kyrgyzstan-prizval-grazhdan-vozderzhatsya-ot-poezdok-na-blizhnij-vostok/",
+      "domain": "zerkalo.az",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "帕尔马主帅 ： 新的一年我们要戴上头盔拼 ， 图雷不在计划内",
+      "url": "https://www.163.com/dy/article/LFLQHLJL0549BAP0.html",
+      "domain": "163.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "United Cup 2027 : Coco Gauff brushes aside Putintseva to give united states lead over Kazakhstan",
+      "url": "https://www.prokerala.com/news/articles/a1856548.html",
+      "domain": "prokerala.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly90cmli",
+      "layer": "reported",
+      "title": "Raducanu wins first match back in seven months",
+      "url": "https://tribune.com.pk/story/2648545/raducanu-wins-first-match-back-in-seven-months",
+      "domain": "tribune.com.pk",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Ohio - Infobae",
+      "url": "https://www.infobae.com/estados-unidos/2027/01/02/ohio-exigira-rendir-en-ingles-los-examenes-de-manejo-y-prohibira-interpretes/",
+      "domain": "infobae.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9pYW5z",
+      "layer": "reported",
+      "title": "United Cup 2027 : Coco Gauff brushes aside Putintseva to give united states lead over Kazakhstan",
+      "url": "https://ianslive.in/united-cup-2027-coco-gauff-brushes-aside-putintseva-to-give-usa-lead-over-kazakhstan--20270102175547",
+      "domain": "ianslive.in",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Kazakhstan faces growing water crisis as China expands upstream consumption : Report",
+      "url": "https://www.prokerala.com/news/articles/a1856543.html",
+      "domain": "prokerala.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "김애란도 이슬아도 질투한 기자 ... 그가 질투하지 않기로 한 것들",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299424&PAGE_CD=N0002&CMPT_CD=M0111",
+      "domain": "ohmynews.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hY2Vu",
+      "layer": "reported",
+      "title": "Los mejores destinos turísticos para visitar en 2027 según la BBC ( y los 2 que están en América Latina ) ",
+      "url": "https://acento.com.do/bbc-news-mundo/los-mejores-destinos-turisticos-para-visitar-en-2027-segun-la-bbc-y-los-2-que-estan-en-america-latina-9818180.html",
+      "domain": "acento.com.do",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9udXou",
+      "layer": "reported",
+      "title": "Узбекистан и Китай отметили 35 - летие установления дипломатических отношений - Новости Узбекистана сегодня : nuz . uz",
+      "url": "https://nuz.uz/2027/01/02/uzbekistan-i-kitaj-otmetili-35-letie-ustanovleniya-diplomaticheskih-otnoshenij/",
+      "domain": "nuz.uz",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "2027  de vizesiz gidilebilecek ülkeler : İşte kimlikle ve bordo pasaportla seyahat edilebilen yerler - Haber Ekspres - İzmir Haberleri - Son Dakika Haberleri",
+      "url": "https://www.haberekspres.com.tr/2027de-vizesiz-gidilebilecek-ulkeler-iste-kimlikle-ve-bordo-pasaportla-seyahat-edilebilen-yerler",
+      "domain": "haberekspres.com.tr",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "خمسة دول جديدة تدخل مجلس الأمن لولاية من سنتين",
+      "url": "https://www.akhbarona.com/world/438710.html",
+      "domain": "akhbarona.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Agil Jamal : That Turkmen is not a Turkmen … ",
+      "url": "https://news.az/news/agil-jamal-that-turkmen-is-not-a-turkmen",
+      "domain": "news.az",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Los mejores destinos turísticos para visitar en 2027 según la BBC ( y los 2 que están en América Latina ) ",
+      "url": "https://www.bbc.com/mundo/articles/cmx22pn12nn0o",
+      "domain": "bbc.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hdmVz",
+      "layer": "reported",
+      "title": "Таджикистан и ОАЭ обсудили цифровизацию налогового администрирования и обмен опытом - Новости Таджикистана",
+      "url": "https://avesta.tj/2027/01/02/tadzhikistan-i-oae-obsudili-tsifrovizatsiyu-nalogovogo-administrirovaniya-i-obmen-opytom/",
+      "domain": "avesta.tj",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9raG92",
+      "layer": "reported",
+      "title": "За последние 10 лет в Душанбе реконструирован 381 километр дорог",
+      "url": "https://khovar.tj/rus/2027/01/za-poslednie-10-let-v-dushanbe-rekonstruirovan-381-kilometr-dorog/",
+      "domain": "khovar.tj",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly93d3cu",
+      "layer": "reported",
+      "title": "Programmare le vacanze con lIA , così la tecnologia diventa il travel planner del futuro",
+      "url": "https://www.quotidianodipuglia.it/viaggi/mondo/programmare_le_vacanze_ia_la_tecnologia_diventa_nuovo_travel_planner-9980193.html",
+      "domain": "quotidianodipuglia.it",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9raG92",
+      "layer": "reported",
+      "title": "Лидер нации поручил побольше возводить учреждения дошкольного образования",
+      "url": "https://khovar.tj/rus/2027/01/lider-natsii-poruchil-pobolshe-vozvodit-uchrezhdeniya-doshkolnogo-obrazovaniya/",
+      "domain": "khovar.tj",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly94dWV4",
+      "layer": "reported",
+      "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+      "url": "https://xuexi.voc.com.cn/news/202701/34676578.html",
+      "domain": "xuexi.voc.com.cn",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9raG92",
+      "layer": "reported",
+      "title": "Эстафета огня зимней Универсиады - 2027 стартовала в Китае",
+      "url": "https://khovar.tj/rus/2027/01/estafeta-ognya-zimnej-universiady-2027-startovala-v-kitae/",
+      "domain": "khovar.tj",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "gdelt-aHR0cHM6Ly9hei50",
+      "layer": "reported",
+      "title": "Özbəkistan tərəfləri təmkinli olmağa çağırıb",
+      "url": "https://az.trend.az/other/world/4263585.html",
+      "domain": "az.trend.az",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -17,7 +329,15 @@
       "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFpsOFpUZzAxaktmOHo0RmE5YUlxYUFYa05QQWJkVFBBcFY5V0JlXzdXQk1EWnN0blRMWXRPajAwTEJZLTNPNFlLcmVmTGh2U0d3UTFVNmx0RThWZWlqSWVPQkg3a0hXTEdWLS1qemhzdjZTNmdCdkJfSWk2cVp3MDNzYk8zbDY0N3prNGQ3OV96RkQ5M2FpWmVSeF9zREJQUlhvVC1aZS1WbzhBeUF3b2dnWdIBuAFBVV95cUxPMmNJZzZ6ZGF1TUpwdF8xbkZmdFpUQ1pLbktUZXJRczBkOEZSRXgySThyMUNzWmNEY3hxTVB2cXBleEQwdkg3NzdqcEt3dklsLWNfN3ZibWRZUWJqU19QbXRLSm9JT2Y1V1dpMEQ1OUFvcm9OUlZlVW1NOUotZzBCRGVZVTJVa1M1cGV0cHJ6NnljYmtkb1V0RXROMmZHbUd1M1hLbzZmOVJpYkFGN2tOdXQzVWczWXZr?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "What Did Central Asia Gain From Its Higher Profile in 2026?",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMG9lZVMyNlhDTHJZRFozWTJHWW1uZVZLb2lGY2NyLTNpZ0tySkV4WDNHVm0xOVVCR3B4c3BTQnZzSEtRNS1QZ1lETXFVc1o2cUVWS2hBTmhibzVKSzNraGMxcmNzc1pFZTVhVDA4QmRhZmdWUkxJYkJpc0VUeXZVZVlVbWZHUQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -25,15 +345,15 @@
       "title": "The United States Is Broadening Its Economic Stake in Central Asia",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmpJQTZ2dHFSV2pma2JXaVUtamVXVXFVX0lPRzlocDUzZnY1M3h3U2dJd05BNHNKendGX0VtR0M0Ym96YzZVNF9Qd293SnNxdTB6VzBDUWVQSlBEZVE5dkxBcV9SZUhHb0JCaFlyUTFEcnpfQVVqUDQtd1YzeUFiSllLRU11Y1hvSnVFeEllY2NNV0V5elZPa05rMm9lSnBPbC1ZcWJQaXNuUXlNZzlVX3F3R19PTy0tRmF2N0g1MmROUll6WFVDUGtn?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Year of AI: What Actually Changed in Kazakhstan?",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmlSQTBXSzZLTkgyZkNMSWs1NlF4WnJFckNVYllzc1ZqcGZMVFYzeEZpMVFrcHM4MmhReWVyUzFQeEtmRWJuTnd4c2kyU0FSd212Mk16RTI1ajJmOFd4N1NadWNvZXNQX05qbExEVE1MRTk0OC1sNEhPSHdQcmFJX1ctU2RsQQ?oc=5",
+      "title": "Beyond Armenia and Azerbaijan: What the TRIPP Expansion Means for Eurasian Trade",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMDJZUE40TzZqWFJvT1RFWjRmUnN4aTFBS1hqX1ZoQmwxd2ZxSkVHaEpQTUV0empkVXhPRWhaYUNZajRWYnMyNDFPOVlUNnVhajVjcnhKM21qZDNCQ0tFQThYcmhLaGltR0wxY2FnZFRFSEIwbkVlVzV6Q0dZSk1oa1hheXVLYmVYOXpKTlZZSld2dXJ2VXZYUU4zYmpDU3FabldRc3Nja2czZ0ZzWmtZVDhXaDBSVUJ3OHc?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -41,15 +361,39 @@
       "title": "Wang Yi on the Consensus Reached at the 7th China-Central Asia Foreign Ministers’ Meeting",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yYVkwSkFrRHZGMmJ6NTFJWEZmRzJwZ1lzWDBpM3hrTEtiQXFXUXRVTFVVOVhNT0JGN2VNWUdiNTMyWGQ4RlpCSEZ0TkhUVGgwdzRCakxsbC1PTzJXcWphQ2xTOE91TGlzR1lraEhCb2Q0YkZM?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Central Asian states step up screening after fatal MERS-CoV case in China",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS0YwX0Q2VVdoNl9pMnRtOWZnZ2J3d0dmMFFSM2l2Z2VXQjlxdkM0ajhTSmR4d1J1SlVwVjR6dk1CTzNQZ001TDZzS01wb0hQQ2lpcm9RY0FramxtWXpuYWxRTU91M0dnWmllRTVpUUxVMHFYR2xBREpIWU84NU1JUkMweFU3Tjc4bnZVQkY5Tmd3azVDQUdKUkJnbVc?oc=5",
+      "title": "US drops \"Mother of All Bombs\" on Iran island base, but Tehran's scattered command is harder to hit",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWY3M2NralNjZnlsLUVMWFBacmlWeEFmblYzVndDTkZCRjJWY0xFTDgwVEo4bkk4Q01feDlPWXNQUWdnV1VYWEkySk9uM0RKekRNaDl3VklkYWpoREh4MkNsa2NLelo4MkVpNjRiOWRRZDh4c2MwQ21lQlplSGhRQTNueVlaQUFQQ1R4MTRnVDlrWGNLSlo4LXNMdHJSZm5TV3FvR1J1UmRoNHJpNE9BZl9ubDNCejVEbzZMeTdlTTktUQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan ranks first in Central Asia for postal service development",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUdkLWdYOWF6c0pZTFUySVhHeGxVY201WTRiZ1gzaGNrWUlKRmtNWlNKUkRVMEZmdk9qQXRiWFMydkVlTG5JQlF3SzFwYUtBWFJOalJUS05yOGl2MGlvT1VkTmZUUlNpbkZaNG5rSGJXa3F5OFVoaGpwcUMwUW40QnV1QVZ3SmdqdjJ1aVhzTDhsTVpzVVRDc3RUUjE4a0U?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Energy-Rich But Power-Poor: Central Asia's Paradox Raises Doubts About Foreign Capital's Real Impact",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWd5ajRqc3AyLXBFNWJBRnFmU3p5Nk9qLXcyS2F5Nzl0eWRWalk5S2lpMmlXclJodFR5U3lTWkF5dlNDUURzaGR0b0l0RWpJa1ZwN2JydTRJU1dpT0w3bnM3YXdUam4xTE1BN2Zrd096ZXpTTW1xWTZJM3RKbVhIdDJPb2RtQ0JkSUxUYzJ1NVdlSmlGelliQ1g3SURONDhxWGZMUFlZNS1XTTk1MzZ3ekNaVG1aM2lkYTlVX29Zc1hxYkJLU0NKVlk5OHp0UnlJX2ozUzVRVHdvNlg5Ykcw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Year of AI: What Actually Changed in Kazakhstan?",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmlSQTBXSzZLTkgyZkNMSWs1NlF4WnJFckNVYllzc1ZqcGZMVFYzeEZpMVFrcHM4MmhReWVyUzFQeEtmRWJuTnd4c2kyU0FSd212Mk16RTI1ajJmOFd4N1NadWNvZXNQX05qbExEVE1MRTk0OC1sNEhPSHdQcmFJX1ctU2RsQQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -57,15 +401,15 @@
       "title": "Wuhan tech powers Central Asia's first driverless light rail",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rM19wOVVTSW9UbFpoSmdIM2s0NXN6cGJuakMzRmJadGJPdUtDYWtKZ1pXUXdZQVpMekxxOW96VG5IWHdXOHpEeGVFWm1jMFdtcUVQM1FqVGdJaUF5VTZYNDA4VXhvZUdVMzY3LUI0WGxmT1BDcE1HZkNCUU5oQQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "China buys 39% more US oil products y/y",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IY3FhM2JoXzJIdDlzT2djckpoOGhLSUJ3c3BfS0NLNFlpUmxMVGNDSWhsUDg1UVRSeFNGV3BVR0hnRkRneG1PN2hOSU9xeEdkbzNfd0xRdS1oaW9fR25BVzY3MHNjei1INjV6c1pCbmM2NHg0c0E?oc=5",
+      "title": "Central Asia Water & Energy Program",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53ZjFKTTc5OUtSN3UtQ2x5TUpvUlBiVkQ3VlhIZ1Nub04wbzhzUkJ0ZWEydHlMZm5tNXItRFJUX0wtYXRjUHUxVU9KODJWX1BhU2h1YmRHSzlkNFpnTTEzeA?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -73,15 +417,31 @@
       "title": "Capitalising on Central Asia: Kazakhstan – A Key Data Centre Destination",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdi15OFJFMFFEQTI4R2xTNE9CSW5xclhpSEZBVWwzRXhKdUFlU1RrRkp6ZVlzVHVUZHQzT1M1NHQ3UG1WdnpHRVpzSGd6bXBHdHFKdUdJOFAydFJ3THp2RmZn?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Uzbekistan: Lasting Peace in Central Asia Depends on Afghan Stability | TOLOnews",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSWFQ4aXplTFdyYmtYZXBCSGdpenJlTjBMTjRMdUxZdUZzWWlJYnJWODlMQmF4NEpGZkZB?oc=5",
+      "title": "Central Asia Roundup, September-October 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0RkQ19SZUJEa2JUbG5hU1JMQnkwdFQ4QkRwZ0o4UlNUTGJWdllDOTRQV2xvemg5QWQzcmhRaDZrRExFaW9hRlJHRlhIWTN0VnNpRjNrdWRqa1lfZFE2dUtGNkliam1HYjhzUWpDb0NrblZXYTdRVWxjN3RaQnIxYkwwejNmR3BRS2FzVDVNV3d5Z2Q4TzRxa1Zn?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Kazakhstan Renews Offer to Host U.S.-Iran Talks After Fresh Strikes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1MwZDNVM3JxengzTUdqaTdOVWZMODhUSkdyaVgtUWxHdVY2YUJJaGtocjFTY3diT0VjUG5BdGR1aGlKQ1dSel9GaXFYTjRBMVFSXzE3YUdlZ2NXZ3BKV2ZEU2dtdHZVNUlmYi1OSUI4TU55MEg1MUN6djdyNHB5UzJRTW4wUEo1cEVnbDBuMkc?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Israel strikes Iran’s Natanz uranium enrichment complex",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQU9mUXJJUktFTk5qRXdISWViN1JEVmpseTB5Zi1MWXpLMWc1U3ZJZEY5d0RWRGc0WmowMktrQXZjV2h5TExzS2ZkQ1h1QllxbDhjU1MxczRZdFo4bER3bldMclJ2NzNoQl90MWtMOV8weVpIMDhlelJWRWdkcHpWWm1zQk91czVtSzMw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -89,23 +449,79 @@
       "title": "Canterbury’s Red Dean: Hewlett Johnson in Soviet Central Asia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1famw1dE1FXzJNYWJPUVRpVUV3X1JrT29JVy1sNENPbmI1NGNqN2FmSGRBYWdWS0VGM1pDUzlYX0NsbEdVSldpeHh4TDNYamZVT2czTWpyTUlYYzBMVWQwS0VGOEN3OC1lTFY5MTFwUERtZw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "DATAWATCH: Macau's casino growth slumps to 0.1% as visitors spend more away from the tables",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3JDdjhhYVJ0SjZub3hGbWROcnBFNjBKeHdiNElKTFJ0b3JEeVZHMWc4LUhRWGVod2RQbVRRVmZkTTdDZkZSZ0F6aU5pY3R3aFdIN1dRVnE0NWdhUk9XTXhha24ya2xTdXB4TTF1UDdNVTRZUG9UU0huTE5QYUs2QWQyQzRnNUFfSC1LQ2FpRkFGb3VhNjFxcEI3azdxVm9OdkMzX0JzVHJrU1o1blJDclN4WTVlcF9T?oc=5",
+      "title": "Missile War Monitor: Dnipropetrovsk goes dark as Russia resumes strikes on Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnItU0xJT3UxMlhMNkU3U2Nzd1RKWHYwNWUxcWN6UHh1Tm9TQUNfSG5zNHlaOW1iQzFrVFBod2NOd1lGRUpxX2hMX243VFBvLWs1dWtPaWcwWEpwT0RJbHRTbzdHX0xoQXlVbHlTdUlkVzNzbFVWUnR1TWZIVjR3YnFTc1ZRc1RnWGQ4eTlHZGFVSG5JM21RZzJWRFJOdEhiYU9DeWRWQVM1Qmg3aDNF?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Tajikistan Bans AI in National Playwriting Competition",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kNDhwZFJTZUFzalI5UXNnd1ZaU3NyanJoQnFYYjNsVGtZQmV1NWlUb0Q0M3BqTXYzYTROQVhnR2RIZnpqWFk0Ml9Xd3g2LXY4aVRqRkZNUm9aY0xFLV9WdjRxSUFUaU9vWmkzd0I1UGY?oc=5",
+      "title": "Israeli and American airstrikes across Iraq kill 28",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUpFZ0tWenptXzF3MUxPRGZDUGN5NmpCZ2lLNUxLcENmeGRoMXVpTHhreXV2SDNxRjVvVWxFZzBsWW9PQjM4UlB3eUplQUNESmRzZ2xBcFpBR29yVFp4MXZFQlB1MnA5T3Z2NUtwc3Q3RnJqa25wZV80ZlNIMnE2QTBmZUNTSTA?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Guinea-Bissau opens seafood export channel to China as industrial fishing ban begins",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdy1nSWZod0Rhc1NhRFRyWjkzYmFwa1RrbWxlNTlWWG05dkg2a3pTVXNXVXgtUnhBdXExQU5RU01Gd1RIX2pqalBjSUdtb3o3RGtWN1U2b0NDZEFRc2xNS3ZSUjRpcWRySDVNbFFBS2c2SmxuMGIxdTE2NnE3SGtVMGZ0dEZfYlpMVm8xaWtQNmpfUWk1REk4YXZoUmFjWWlQZkVVT1V6ajFZVzNtVzNXZkI4dw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Iraq’s Sadr rejects strikes on army, calls sovereignty a red line",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHFjNy04SDhHRnJzN2hUeG4xdkpIMHA3cjBsbWNYcW9oc0EwQVoxaW9zT3hNamFNNGN4LTZNMm14bnplNkZHV294YXdISzlnN3NJby1xRUVXdE1BSktiV2Z0Uzk0Unl0TzN2Vktqd2lfVkhfTUVtN09XalMyZkdiQWxTeF94eEZBWmhJTFZLd3FkSExQWnMw?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "China buys 39% more US oil products y/y",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IY3FhM2JoXzJIdDlzT2djckpoOGhLSUJ3c3BfS0NLNFlpUmxMVGNDSWhsUDg1UVRSeFNGV3BVR0hnRkRneG1PN2hOSU9xeEdkbzNfd0xRdS1oaW9fR25BVzY3MHNjei1INjV6c1pCbmM2NHg0c0E?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Ministers from EU, Black Sea, South Caucasus and Central Asia advance cooperation on cross-regional security and connectivity",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWh0M21GOTN6b3d0T3ZVaWtYU0lHNnFyZTVfeXhMOUlPbi1rM2M0bzVrNVdOOTduZXdQb0tpcTh5OWlhVlRXTDY4akNzeFhmekplOE1Hb1NNYkpwRXBrTDkyVXJFWVpKT0d2VHFiS2UtTE9lYnhnQWc2LV96YXVhbWJVR1dsT09RQ2VQbnJvQUFpOGx3aWpRblVjU1k3SThjTjBKd1N3RHJOcHlTNUxWV0Jod0pSTE04ZXlGTldkbzItWkhEN1pITFl2aTZmeGNRMURoZUlCZnBibGgtLXozRXlRV20?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Working Together to Protect U.S. Organizations Overseas",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Kekpwel84X0lKQkM5WGR0Z1FST0dNNWlwMlJwcXZRWm03MUFrM0l3ejZLUmdSVk5IRzZ2dWk3R2VxaU9weTNwcjZyYWR5VDcwS1dJUXI0MkQ5MUxKenhkbmlmQkh4M0VqTTRUa3Rjd19oZzZtOGhv?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "How Local Agency Reshapes China’s Influence in Central Asia and Beyond",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkFmMUZ5Q3hGaFFBOEI2WkhHZ1FxVlh4aVdFTGlZSXFwLVZKVlQ5Z25XaTlEeGZmQ2dCcm9oM3BNNDYyaWRiN2FKUnN1NG1lNVlxOEZLZmdjc1VJMG1wc3hSendpM05GSGwyS1BYWVVUSEFmZHVNd2c5Qm93RExNU3VOdjBSUjZqSlUxMHRvZm9ubGRnVDVUc1pnZGVaME9OYTFOSnVJQ0FFWVljekdPNTFkbzM?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Reordering Central Asia: China’s Emerging Economic Hierarchy",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHE4dHdfZXAyX0t6em5HMXU0T0IxWFI5OFFBQXc1SDhTa0J2dVdSZXZtem9ibExYTHotR0Vyb2hFNXhQdUJMUnJUX0F0aDN5QktFU3Q1NVdFd1BQdTl3N1ppWVhTUHhIU0U4c1RPN3gzenlzbnF3eng4WW9PbTlrR2UxYmliZFJnVVVZRkQtc2d0RnpYYU9IR0p3amY?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -113,15 +529,55 @@
       "title": "Taiwan’s Lai offers China exchanges on equal terms as 2027 arms deliveries peak",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1ZBZkl1NkI5MHFJbTdQTm9qUFMtVGYxcERONVBjVDNScElsWERhU2JKOC05UDZLaTdSd0d0dU1BSGhLVlF3YkZjZzQwUENKNGhPa3BWUGNxWXEwajhzSzVYVXZJQkxobFljSEdqeC11LXdmQl8yYjVFUkhRbllsRWUwNnM2N2xWYWcwSnJhc0h2MXZKNVJEM0NlVVNyWW1OSURWbm9kQmJtZ3c?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "India scraps diesel export tax, adding about $0.85 a barrel for refiners",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHlsWkcwSWRyVEpWdUlOSTZKMURnUVJRTG1lb3VqbDNLSDlvamo4aTc4QjdYdGNhdEhmVi05b0JuSXZuZDRPWFZ6a0FpUVlrclAwMXYzdXM3dklET2daSnh5d19NaGQweTYwT0J5cUxOT25veFFtV3pVS1Rpajg2VVdVZ0FFN1FRU0RnVVhPMzlpRHllNEhEWDZieGZyLTV5?oc=5",
+      "title": "South Korea lets founders keep the premium as foreign buyers take control - IntelliNews Lambda",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1RuaWV0UFhqSEdDckxtOUpITkhfUGlLSnFadk1STTZ4Rjh5QXM0RzBjUDlxY1dKeVNVU25kQTN1LWtldGEwZDhpRnNBZFZVWlQzeUJvQlRCYWdkZDhXUUlEUVpzWHVuY1BWY2lrVnRjOHRLR1dWd1JyZ0hiTk9RYlZZWmg3LUhOYUtpWTJ2b0QybXdQMzI1WGJrdVc1SnVQNzFYbE44Nko4aG5DZW9fWkd3bkZxdDJRLVVQcXNn?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Global and regional climate change impacted Paleogene mammal faunas in Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94SzVPaU1DNzlHT1ZFTUVBY0ZZSjFHSUFkVTRZbGY1MzlLNWtwMHBmYXBTc3dpVHI1dWFvTE50czBmQi1pWUQtNF9YdVF1VWROQUJrVzNBUEJ5SFhSRXVZ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Russia Is Exporting Its Fuel Crisis to Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3V0Q3N2Q0g4VDFnMTd1MnB3N3JPN2xtWlIwbzEwZHl5T1AtaGdvdkwybWlISHhpdE9RblZSb3FsRnM1VmdseG9WXzhIYjQ4dW9fZFlwX1ZhN3RmZ0xIVHp6bEJxNFhkci01VHB6c2hoWUZkMmxZZFlTbnZpZ1FOX2xIUDlLQXlfRXNGVkhRTQ?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Handbook on land degradation neutrality assessment in Central Asia: Regional experience and practical approaches",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm9vMG9vTkN1Ym4yQzFTVzJiU0RGV19SdTE2QUxFTWs0amtYZHF5STRKYzVhdzQ0OXMyUjJCbGJmNXUxZ2VaT1J6TzQ5ZnhhdVYyUVBxb0VDWjFOYkMzSnd4WlJsRnFJdjhlcHk0ZEM1UFc2ZWh0X0RtUG9zMlBWRlRIUmR4aG1jNE1zQ0dLSjZnSjJTdjNiR0hHd1BkbVlwM1YtMVEzckhTbHN2OXdGZi1Ddlo?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Indonesia checks $60bn of resource exports as Nadi system starts",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1lldndJMjdaX3FFRU9iMTNCTnNnY2I5ZlVjYnpCR3BMRUh4bXhfNHhmN1lNSXd4YThSWV9HRjlDY3NtWFNoS1NHSHVZWHRHZllxdXRialhqRXVTeDVkaFpFSG1CblZlSWRPSmRlMzFaQWhfQmszS2JXVEV1a2xGOGFzU2x6NTZoYXA3M1UzYW5ZdnRueUFB?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9uZXdz",
+      "layer": "reported",
+      "title": "Iran bans tankers from Gulf oil terminals as Qatar clears ports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEFIbWhreEZ5bnk4dXpJZlBPZXV0REVMUnVobmVnOTB4M2RURUtvVGZ6T0llc2hnbi1Sa0xmU0c5ekQ4dHdYQkRqRWhVbktZekM4SkJ1ZTRGbzhIeThEWkpUeDJVbzRkbjhVZHAxYmhSdV9UbW5KV0MtTmR6QjhwU2ZKUEFuNms4Ry1OcTNiVkhSVXRCTzZv?oc=5",
+      "domain": "news.google.com",
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -129,135 +585,7 @@
       "title": "Indonesia’s compulsory export checks begin with a fee its EU pact appears to ban",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOei1fTll6bWRDS2duRWVXQWxjLTJoRUFWRXQ4SGF6eHRZYlFZeGI5N0pIUlh6NFJiM19EQnFMdmpZRjNlQ2dWeGw1RGZ1a0lEU3JZbWVnM2l1eTQ1UkNDbDd6OTVoaVZCUW53V3I4aVcxVWVoOWlFaW52eDMtcUc2QmJSV3JWRjlLb2lJUGhXVkVYdDZwa1htWFR2QzJ2QVF4VVI3RGYtWnlLZC1w?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran vows cross-border war, silent on Khamenei after strikes",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR2dQSDRhbFhXNW1IcV96R3pxWEcwazctTVZBZkhaTUJ6d3JHWDBubVJjZWhJbXktazFZdHhOcWNUc2h2LWF0V1dKa1NHdkl6XzNYYWNIaWI5TV85VXNaSTNHVFJVRVdpcHVBS3hxMDI2djZNaFhDZlhuS0w2bWdodHhWUnY1WVlSc2NERmVLX3V3UQ?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran halts all flights at main Tehran airport, shuts airspace",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEZTaUJIX0Y5ajY5YXdndkpfbUh0WHgxZEJUcjJKZjIyQ0lwNDJaY2I1TmF3eW1Md05ETF90NUx3c0JmczcwUVotdWNWXzVtYzZhMy1ZUTcyRVl1UDBFSUlTR0ZsTk5CanFxd1NlcU9yNHVZUEFKV2JMNUVrSmY0OEh0aVhpLXRReXoxTFR2WnA1b0E?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "China’s banks put more new money into bonds than loans as returns shrink",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2RqeHdLYV9Welc4emYwTFRNT2FWbWJwZGtDQ2doMnBMRUM3ajhGU0pBdEl0Y085M2pJWkhnTmk4OXJUY2J5WVczZ2l3SzlaeDFiM3hCYW5UNHlnbnNESTdPMWpkTHRQdEtlZjliVTBtWnU3UG54eTU4TFk0eF9RbTFkcGNrUm1lYVZleWNJT0JXNjVibEtIQ1lGMHh1VFZSRUE?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "South Korea’s students have leverage that India’s exam protesters lack",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbml4TnQyZGlaQTU3Q1dCQ19PX3lmdk1WemVzWlpXTU13T1plbU9NWi1TZjBieEl6RkRUX29lM05TVUFRVFVLYmhtWTJqdUE5Z1BfVTVrbVNOdkQySklBMG1vcnhwVXRtLUVTRGQ2RjdGV3ZPX0tncVNoX1h6NVp4UklsU2Q0THRqcW1Gb2xaZGlzdm5fc0pVbG5XNHFiZw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Foreign investors own an eighth of Japan’s debt but do nearly half the trading",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0ZIMHRqdDRPSGpFS2MtZ1VyR1VoRG52RGMwZUljaE9HTmVEclZqc01UMUxHXzNKUFZCUkxhTDJZYndCUUFGSUs1UEY3TXNfY2FGOFhFcElyZm81OUNXOHJyTzd6V2hvOWllWm9VV0xWbktqRWxVYmZmSUkxN1Rlb1hwckl3Zm9wZTk4ajY3c2VOaDcxczNCS1pGbGFDaVAta2xQWFhrNkhvUQ?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "US strikes Iran, Trump threatens to destroy its energy sector",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNUMEN4REJ3YXQxcjFuamNUOHJKNmNid2RvWDBsS2VtaUdmTFFPWTJCUVJlSTR5SjRMWWdFYXEtR1pCLWNPU0xpX3Y0dG1ndXZyRkREU3dHaWZ2SVhVUXhBZTJMNTJlZE5CUllTa0wwa09qZ2hUdWRNZW1tYjFZMzFram1yM1NLM3dYWjJXaTdWeUU?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Indonesia raised rates twice as far as India but lost far more on its currency - IntelliNews Lambda",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkdKbk5RdmZfWnRRMXllQkZSMGtEa0V4b1B2TTVwb1hYTUxOaGhkWmZMRHh0LWIyT3owN0N0dDZpVm5ENS1RM3RtUDBWd2JuTGRoTlpUZ2FuZ0ZDeERrR1MwUXRydWFscG91ZkNTbldYN1EzVXZBbnhaejBHNTRXSDlfdDVMVXhfRUVsbHdxZTVFcTN3M2g5dmVEeEkwY05uLVhYc2VFa2k0OHNLbXFveGc0LTd3WXRlVHkzYndOd0pxbFZz?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "How Kazakhstan’s Botai Culture Inspired Danish Novelist Leonora van Deurs",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc182ZmF3MVVxd3dqbktiTE9KRldNMU1GZXNXRERsV2pCN2puNmxxWlAxUTBrckExaVFtODBOa1Fud0N3WVA4eDJjY2VaTDBuUTQ4d0F0M3FjcjN0cTJhbU5XRjY4RU1vMDh0MkFkWjBocTRka0s2LThmQmFnRmo4N1Qycmo4c1BuQ25ITTVPN2pVTEljbm5zRnVEdUc4a1JRdEVGdzFRQ2FPVW8?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran internet connectivity falls to 8% as strikes resume",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2M4VlBxdV9naUZwV01ybnpDX1MzQThnYmJ6VE41TDUxaXZOR0N2LVZpX2FoNGZodzBDTVN4X1lNUWVNT1JRRno2YVk5b2JOWkp0Q2dnRV8yTkg1NmpxOEIxNWNuSUVGQVhzSVJjdVI5VXNwS3NCd3d1NC0xUEVxcVJOYjJ4OFBVVHl2Xw?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "US reports no long-range strikes in Ukraine's New Year truce as Kyiv reports 5,726 violations",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2VJUFJkazVvTm5EWGk5OGhLY2x1dE9HN2p4NXVPVzkyMUNMUGQ3MHVfNExQM2NiME9DdDJYZDdCTGRkZmthSHlFMnRMczRyTDdlN0NvWGRaOHVIT3NxNDZBRC04OGVQZEdRS3N3bFFoSWZEUzJQR1EySXEwZjQwTFRVTjJoMFdabDVtQnFQamlsYmFCcEQ3bUNlZWFTYUdXbTk0Qjlwck1ZT0FjVWRBMnNlOFBEdUs4YUczRA?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Marina Silva disputes Lula’s reason for cabinet exclusion in Brazil",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVThuWHc5NVdCQUFiaC1uUm90WUp4SWRYOVNLelliam9aN1kwbnphSlhVRktjS2k0RS1HcjZ0Z3RfZmtFX3BybmNTalRreGZKVm8yb0JPZy1BMzN5bEliOUR0NFItMEJESnNpRXJOMGJhU3NCdUhoMGYtWW9FR2hFOUwyekVfWlhHZTUybnZTbmkweVVqN2NMaHpmUQ?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Iran expected to target Gulf oil facilities after US strikes",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzhRMVgtZ3FiOVY0a1JhQng2QnczQjV1cGhBYTJBYmlFQzZTYnNPVzBrc3VzeWVyWDZUQVJPZDM0SkozLUZadWl3eWo1MXJ1WHFTNDhEalMzUnVpdVVvbS14VTVQR3dpZVkyN0xjRl9kTHZ1LUZoekVPdURoRHNsaTdEQy02MExLM0lUeV9kazVkejg?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Venezuela’s Maduro planned to oust Delcy Rodríguez before US raid",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzUtelE0RmtTZlRvbEFQaDYwbkNWNVR0RmJhY05VWGRURVMxSkYwREF6eHBlclg5OXRfcV9MZmRfUDFHYjRSeVFnR3NKVlZxN21pcGpDdi1xeEVacFlScFhfWE5MTlhjd3JMTlVVMDdLMkdIb3VRSGRsTDVSMUJHN2NieVpVb1Y1MzItVXdGdTVJSENaaHQ2Vg?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Uzbekistan assumes Commonwealth of Independent States’ chairmanship for 2027",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlYyRzBzNFRxTF9ucWY0MlI5UW9BNm5mU0dpOG5RbExLSVFwZU5LNFh3Q1A2LXlRLTlXaWtwTzd2WjhQbmh5ZXFMd040bVZ3Q3VQWlJnQTh5SzRyeURzaF9QQWhxbUJmNGRpZkFEQlRUbU1jQkphV3h1a3NHUE1tTE5BM1hDMEpTVkJneEk3aU5iQjd3NVNQNEJuNVQ2UkVkTXFRQndtZFJFNHZGU21WWTlDUmFnQ0E?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Bukhara deer recover from near extinction in Uzbekistan’s forests",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaWM3NEtIZzVzWENsZFFoNEktOVdwYTg1cjJjNXAxdGF1NDRCMHFIUGhrd0xIdWFYMDNINS1tQ2VkdVJkbk9PdWhhbTNWcUsyZDZ4NTFPVmdOOTAtckp6ZDVvWnhtTlNaUS1NN09XN0VuTENkSEFTTXdZSnZ4V2otNTI3S2hPTHFMMjExcTVQdTV0MU15NkJGUHFIUkFqZ0k5OWsyNjVDVGpCbm15Z3RUUHZLNVE1S296V1hKUGQ1dzE?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Turkmenistan sends humanitarian aid to Ukraine ahead of New Year celebrations",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzk4OWlNVmZwSXA5Q0g5bk1IZXlqSWhGaVRKSlh2dXNLdjJzZ3l1UzA5VFNUbXA3cGtzUHZBN0MxZWlWSG5NRnR2NE1aSF8yeXQxSjVVckthMzgyUlMxcmFaVjdLQ1l0Yk4tR1R0TTE4SmdRbmJNWTNEUVhKUll0X2FydzRHYXd6VTJ3bkFVczFqd2VIRFg5bi0tQXkwSFE3NGlubHdpUndVaUNDZjFqT2hKLUVFbVBmYUxF0gHAAUFVX3lxTE4zWlpfX0QwVnJ1WFR3Mld3bFREOGRRUGhlVDFCbkFFR0hPN09ZR2pPd3A4dlJzWkN1ZlRPOUs4TGNMdURFYk1TZFZ1OXRmSWdLaE9JNmNoTjVLN3ItUzd3RnRzWEszLUpDN1ZKUG0tWWRaZlVEZUlqOHpJU0VNSlZKYjZvOFNKankwT0hoNEdoU29LcHl3YjJMSmI4bE5INTl5NWI4dHdVblNuMkkyX3FLWHMtcThvOGNNR1lveWRGNA?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
@@ -265,63 +593,55 @@
       "title": "Uzbekistan Airways enhances long-haul fleet with A350-900 delivery",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTBmQ1gtbFF2dXU4ME5tZHV5cDI1VHVPSkhpeTJZczJnOWdmTG5jOHdDeGsteWtDMWlnTHl3d0UxQy1XdkNaQV9feXlpdVpLWXZzajR5b2IxWkNFRGQwNGNRVy1zLVg1dFdyQ3N5ZkRlTlNhckE1d0g3R3ktbVpUNUNDN05PM1lxM2wtVWZLM1I5UXFUWVFIX1YzcjBHNUliakZEUXJSYklhQ2lQM1RrLQ?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Russia opens food companies' profit data to five agencies as pressure on retail markups grows",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0J4UTNSaFFLc3NRSGk0blF0OUZsemdrOVZpYXp6NEpIdGx6cDA5Wll0cmJVUTE4Nzc2Yy1IWW5YZV9tY1NFLWE3VTBHTk1wakxpbzRsa2NWYWNBNm1wbWlEREtwMlV1Z1lkWVFOR0dycDc3aHR2Y0tlUVZoa2U2SUVCaFIwME5NejctVldwTkRhbzBNeXZDa0gydnppZklJTy1KWTVTZGxMS1R0UEVuRlVGeXR0OHNoeWJKUGhR?oc=5",
+      "title": "Pray for Central Asia – English - International Mission Board",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42amNHYV9jeGJib0ZiWWkzb0FrSTU1SUJ3NzhnRGhQZjNtTTMtNll2NU9sMk41VWo2OUtRNDBSOEhVNGNsUGI4Z2ZIalBVOTAtYzQwSk0wX3hHY093Q3ZPVVhBWW1GRklp?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "US, Israel target Khamenei in Iran strikes as Tehran fires back",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdTYxaU1Cb21ValNJanNqWk5ZemdvMUJPVktwZG4zVHZDMjhQSmY0N0J3a2RrbEtsdWc5NDVYc2MtU1hIS0RhOTg1aUxJeklGV0xhQWlmN1dmaTdmVXBocWZCSGNTZzN2aENxbmNxdXoyMEpvZ2dzcXA0dEhQakltNm12VDBFd1p6eXBrM3R6XzY?oc=5",
+      "title": "Trump Makes a Strategic Play for Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3N4QjhMSE42aWcyckt0TE45aWtnMzB1VnZZek9tcS1lN0xYQWNiaWVaYzVNNXQ0bnZNaVNDd3lGSFl5NDg3M0EzQ3NseWpfcEQ1cUVGUWRKdmJsRXRrNndKUTRlTF82VmdaRUpCcHMwb2ZsRTFXeV9CMUxlNElQV01CMi1Bd1R6cG8zT1BoMkNudUI4ZHc?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Hungary targets 2027 euro timetable after failing every entry test in 2026",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjRUcy0ybjNLaDZBVUtNMFVOMVRRalNIdURYREZqdmprem1kWWZCT004ODV6djF5NWRDOVZObUJTbWNMUzNWb0pSRVQtVktPWmtWTmFWdU11a2tTU0JBQVBKNWtKRW4tMXA4cVNHclN1MDYycGRLMTFEMmJkekJJWU8wTkNsa0Fjajd6eG1nMGRBR2FVZFdiSUw1ZFZZLXFNZmF3NzFB?oc=5",
+      "title": "IFC Supports Modern Agricultural Service Centers in Kazakhstan and the Kyrgyz Republic, Boosting Farm Productivity and Creating Jobs",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTZUSklPX2xkalNyVEZXNkIyXzJQb0VvTW13c05RdlZEV2taMzNPOW04NmFHaUJrd2JTQkdZQTVmQ0dRMnQya3VwOEtmOW12MUNGTEZEc1ZJOEMxZ0hMVndINEttR3BJd1d3X0dzbVlVZld1RTdxQmlQd0FfVUpBeDBFcWZMb0Jaei1vdUE0aHF2Ymd0VnYwYkNUV3d6SWlDdmd1eGVSVndIM3BsZG5veWVqVXhsTVJudFE5bw?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Iraq to issue guidance to citizens in Iran after strikes",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVZCTXpOeDBzU1pyUHk1TEhTTmtYWm5BUDBZZjhmTW0zTEh4dFU2enM0bFZfbm53SkluQmdyZFp0VWJwZ0pGcWlRQTlWOXFyZkoxZFMwNGkyeUQtUDRzMENmWk5NbGtyODJhUFN1dzhFUldZOGNETTBOQjlySlp1SjZhaW5QYXpMNzJHRmN3?oc=5",
+      "title": "Call for proposals: Mountains of Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObktRd1EtUkkxTlJrZjhMVWxidmhrQzRaU2UxWUVKYnNIWHFMaHZCVE80QUZobnYzYmtXZzhkd0NIWDNlcE54X1R6RnlWYXl6b3dmZ1BIUW9OYUFGbVhLczJmSnZxWEhReHIwa01ZU1E0Yi1RdnZzcWtiYi1JSldPX1BkZG1ha0JrRkcyUlEzR2hXTWpVR01sdEF2eDh1a0tUZHJj?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "Between Nauryz and New Year Tree: How Kazakhstan Embraces Both",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHhaUnBsUS1sZEYyemk0OVhIMWR2bUJCVmJibHdyQ180SUQ4VHQtMzA3N0dHS1RsN0dBVHdVQUdJS0htLUdWd0R1YjRaOERscGpncWktbHF4eDMxd0UzQkstYktpRm9fMC0zcnFzbzk1Z2RoTGRtNmFNMnVzZjMydElVVDdmZXNXY1ZoYk4xX1NjWk5qOFVua3Jn?oc=5",
+      "title": "Schoolbag load and relative weight among schoolchildren in Central Asia: a cross-sectional study from Uzbekistan",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01VU85aGJpcTZ2QU02RnBWaWZ4ZnVQQVZLNGJ4anJsZVNFYXJUakpMSHA2RlctbDNTbWdqREc5QVJEOWRQN29QOUFaTDFULUNISXhxMEV2T0dXeG95cW9B?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     },
     {
       "id": "rss-aHR0cHM6Ly9uZXdz",
       "layer": "reported",
-      "title": "The sand cat weighs 2 to 7 pounds and lives in deserts from Morocco to Central Asia. To find a mate, it barks like a small dog",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalRMUVhoSlFDN0Y1U0ZzYkhObWk1bV84aEVnSWtQM2I1bmg3WVBacjVxcHN3aGEzX1l2UGx0NnFodW41NVNITkI3UDdwSGdTYnN2M0MtRWpzWW55S0Rjd3lEZm1RQUdkZ2V5Qm1WbFpMNmFHS04tT3VDY0g2Sk9RRGx6N3J4YVpVMHdkUjVWMHU1ZGFkM05HSnNRTUtEejJ1VUJfTzEzcjVfY250UXA4d3BobU9YenJzcXh2SFc1THNQeW9JMXluWUhKOGVkcmlxWmZKYlJaTE44aDNQTW5kQ212RS1sV1FvVHREWDdkdkdGbHBOS3hnOU12bw?oc=5",
+      "title": "How Kazakhstan’s Botai Culture Inspired Danish Novelist Leonora van Deurs",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc182ZmF3MVVxd3dqbktiTE9KRldNMU1GZXNXRERsV2pCN2puNmxxWlAxUTBrckExaVFtODBOa1Fud0N3WVA4eDJjY2VaTDBuUTQ4d0F0M3FjcjN0cTJhbU5XRjY4RU1vMDh0MkFkWjBocTRka0s2LThmQmFnRmo4N1Qycmo4c1BuQ25ITTVPN2pVTEljbm5zRnVEdUc4a1JRdEVGdzFRQ2FPVW8?oc=5",
       "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9uZXdz",
-      "layer": "reported",
-      "title": "Press Release: Uzbekistan Airways takes delivery of 338-seat A350-900",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFpfRTdWUEV4cml4ZDRsc25ldlc5RUxtMDQzWUk5QjRCR1l0LUdobWNHaUVVV1hBamx4OHFBV19qNjVPUUppTjRKc2RjYnJ4Z3c2RExhTlpYaVFlV1dTa3ROT0gtN3ZYcXliYUQwMHQtQWVmYkZ3aU11N0owY2xTbWprd0J0MXAyYmVIRmdJSDh4bjQyeV9ucg?oc=5",
-      "domain": "news.google.com",
-      "pulled_at": "2027-01-02T07:36:23.715Z"
+      "pulled_at": "2027-01-02T14:58:05.315Z"
     }
   ]
 }
